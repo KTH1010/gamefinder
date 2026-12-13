@@ -1,0 +1,81 @@
+{
+ "id": "2932450",
+ "name": "Airsoft Online",
+ "description": "Airsoft Online은 커뮤니티의 베테랑과 초보자 모두를 위한 현실적인 가상 에어소프트 경험을 제공합니다. 커스터마이즈 가능한 무기와 사실적인 물리 시스템을 갖춘 팀 기반 멀티플레이어 전투에 참여하세요.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "시뮬레이션",
+  "스포츠",
+  "앞서 해보기"
+ ],
+ "developers": [
+  "Pixomnia Studio"
+ ],
+ "publishers": [
+  "Pixomnia Studio"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/22be16f3e283baf34b5853b443aaa57d3c1296cf/ss_22be16f3e283baf34b5853b443aaa57d3c1296cf.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/22be16f3e283baf34b5853b443aaa57d3c1296cf/ss_22be16f3e283baf34b5853b443aaa57d3c1296cf.1920x1080.jpg?t=1797086549"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/2b32f13a82ff9e59035d86bc4aa8d39a595e5805/ss_2b32f13a82ff9e59035d86bc4aa8d39a595e5805.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/2b32f13a82ff9e59035d86bc4aa8d39a595e5805/ss_2b32f13a82ff9e59035d86bc4aa8d39a595e5805.1920x1080.jpg?t=1797086549"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/56d828a535eebe6d67f7caf174644c9e866f7125/ss_56d828a535eebe6d67f7caf174644c9e866f7125.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/56d828a535eebe6d67f7caf174644c9e866f7125/ss_56d828a535eebe6d67f7caf174644c9e866f7125.1920x1080.jpg?t=1797086549"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/22374ba34a1f623c2d3781dbc0054d3ab5b30bd1/ss_22374ba34a1f623c2d3781dbc0054d3ab5b30bd1.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/22374ba34a1f623c2d3781dbc0054d3ab5b30bd1/ss_22374ba34a1f623c2d3781dbc0054d3ab5b30bd1.1920x1080.jpg?t=1797086549"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/37e7fb0c0fd927ccf35e110e29ae60c25c3bce54/ss_37e7fb0c0fd927ccf35e110e29ae60c25c3bce54.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/37e7fb0c0fd927ccf35e110e29ae60c25c3bce54/ss_37e7fb0c0fd927ccf35e110e29ae60c25c3bce54.1920x1080.jpg?t=1797086549"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/f9aa54f01014e4d1a3cde63806d5bad38416c69b/ss_f9aa54f01014e4d1a3cde63806d5bad38416c69b.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/f9aa54f01014e4d1a3cde63806d5bad38416c69b/ss_f9aa54f01014e4d1a3cde63806d5bad38416c69b.1920x1080.jpg?t=1797086549"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/461357c94bf1000b01ebee3221cee079269326ca/ss_461357c94bf1000b01ebee3221cee079269326ca.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/461357c94bf1000b01ebee3221cee079269326ca/ss_461357c94bf1000b01ebee3221cee079269326ca.1920x1080.jpg?t=1797086549"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/941c7dc450fbf3ec9d4790ea93ad58603b7ae41f/ss_941c7dc450fbf3ec9d4790ea93ad58603b7ae41f.600x338.jpg?t=1797086549",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/941c7dc450fbf3ec9d4790ea93ad58603b7ae41f/ss_941c7dc450fbf3ec9d4790ea93ad58603b7ae41f.1920x1080.jpg?t=1797086549"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 11"
+  ],
+  [
+   "프로세서",
+   "Intel® Core™ i7-6700K"
+  ],
+  [
+   "메모리",
+   "16 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce RTX 1060"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "25 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-13T08:00:05.918Z"
+}

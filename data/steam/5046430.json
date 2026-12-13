@@ -1,0 +1,67 @@
+{
+ "id": "5046430",
+ "name": "My Little Secret",
+ "description": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "인디"
+ ],
+ "developers": [
+  "もえねるあめ"
+ ],
+ "publishers": [
+  "Waku Waku Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/e7909fe6434eabb779f0d4a2ba6482c6c50107ed/ss_e7909fe6434eabb779f0d4a2ba6482c6c50107ed.600x338.jpg?t=1796958032",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/e7909fe6434eabb779f0d4a2ba6482c6c50107ed/ss_e7909fe6434eabb779f0d4a2ba6482c6c50107ed.1920x1080.jpg?t=1796958032"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/b5c77873155f4ffb309f02b98b4f8e7a0f2bd343/ss_b5c77873155f4ffb309f02b98b4f8e7a0f2bd343.600x338.jpg?t=1796958032",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/b5c77873155f4ffb309f02b98b4f8e7a0f2bd343/ss_b5c77873155f4ffb309f02b98b4f8e7a0f2bd343.1920x1080.jpg?t=1796958032"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/729fca2d4d096e35be8455a34068843a9e9494c8/ss_729fca2d4d096e35be8455a34068843a9e9494c8.600x338.jpg?t=1796958032",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/729fca2d4d096e35be8455a34068843a9e9494c8/ss_729fca2d4d096e35be8455a34068843a9e9494c8.1920x1080.jpg?t=1796958032"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/547e56c15ed611243b8856659e9bf13c6f5c0a4d/ss_547e56c15ed611243b8856659e9bf13c6f5c0a4d.600x338.jpg?t=1796958032",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/547e56c15ed611243b8856659e9bf13c6f5c0a4d/ss_547e56c15ed611243b8856659e9bf13c6f5c0a4d.1920x1080.jpg?t=1796958032"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/1a53fe8b122cb7179de60f914ed7a3c3fd026d28/ss_1a53fe8b122cb7179de60f914ed7a3c3fd026d28.600x338.jpg?t=1796958032",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/1a53fe8b122cb7179de60f914ed7a3c3fd026d28/ss_1a53fe8b122cb7179de60f914ed7a3c3fd026d28.1920x1080.jpg?t=1796958032"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/702cf799dd9be0973319fdcbf4994a95180dc67f/ss_702cf799dd9be0973319fdcbf4994a95180dc67f.600x338.jpg?t=1796958032",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/702cf799dd9be0973319fdcbf4994a95180dc67f/ss_702cf799dd9be0973319fdcbf4994a95180dc67f.1920x1080.jpg?t=1796958032"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 11"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3, AMD Ryzen 5"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Intel Iris, AMD Radeon M"
+  ],
+  [
+   "저장 공간",
+   "100 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-13T07:59:52.989Z"
+}

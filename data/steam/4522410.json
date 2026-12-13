@@ -1,0 +1,76 @@
+{
+ "id": "4522410",
+ "name": "余烬列车 - Ember Express",
+ "description": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the \"Ember\" incident, and rekindle a buried memory with your mysterious superior.",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "plasmafall"
+ ],
+ "publishers": [
+  "WindField Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/84adb5418275dc42b67e70d440ded5ce6b172178/ss_84adb5418275dc42b67e70d440ded5ce6b172178.600x338.jpg?t=1796972350",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/84adb5418275dc42b67e70d440ded5ce6b172178/ss_84adb5418275dc42b67e70d440ded5ce6b172178.1920x1080.jpg?t=1796972350"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/54d6342baa3863c94bec1eb5c6b78821914f24ea/ss_54d6342baa3863c94bec1eb5c6b78821914f24ea.600x338.jpg?t=1796972350",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/54d6342baa3863c94bec1eb5c6b78821914f24ea/ss_54d6342baa3863c94bec1eb5c6b78821914f24ea.1920x1080.jpg?t=1796972350"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/1ae7bfa4b5753bd8a1e4c0ca36bdb40e483e25aa/ss_1ae7bfa4b5753bd8a1e4c0ca36bdb40e483e25aa.600x338.jpg?t=1796972350",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/1ae7bfa4b5753bd8a1e4c0ca36bdb40e483e25aa/ss_1ae7bfa4b5753bd8a1e4c0ca36bdb40e483e25aa.1920x1080.jpg?t=1796972350"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/34eebb953b302052e102731684023ca139e9d9ef/ss_34eebb953b302052e102731684023ca139e9d9ef.600x338.jpg?t=1796972350",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/34eebb953b302052e102731684023ca139e9d9ef/ss_34eebb953b302052e102731684023ca139e9d9ef.1920x1080.jpg?t=1796972350"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/ff7fa05d1879eb2cab2bcb07d82f76c481fd4249/ss_ff7fa05d1879eb2cab2bcb07d82f76c481fd4249.600x338.jpg?t=1796972350",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/ff7fa05d1879eb2cab2bcb07d82f76c481fd4249/ss_ff7fa05d1879eb2cab2bcb07d82f76c481fd4249.1920x1080.jpg?t=1796972350"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/1dcd2f3f3a1234a472cc97ac47a39bd5a6c3a837/ss_1dcd2f3f3a1234a472cc97ac47a39bd5a6c3a837.600x338.jpg?t=1796972350",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/1dcd2f3f3a1234a472cc97ac47a39bd5a6c3a837/ss_1dcd2f3f3a1234a472cc97ac47a39bd5a6c3a837.1920x1080.jpg?t=1796972350"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/b23bfc67362c0c5f90d766ca567093ae4f60778f/ss_b23bfc67362c0c5f90d766ca567093ae4f60778f.600x338.jpg?t=1796972350",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/b23bfc67362c0c5f90d766ca567093ae4f60778f/ss_b23bfc67362c0c5f90d766ca567093ae4f60778f.1920x1080.jpg?t=1796972350"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel i5"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GTX1080"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "Realtek"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-13T07:59:54.613Z"
+}

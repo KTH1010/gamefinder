@@ -1,0 +1,64 @@
+{
+ "id": "4731230",
+ "name": "끝나지않는NowLoading",
+ "description": "과연 당신은 이 게임을 “플레이”할 수 있을까!? 『FINAL TALES QUEST』를 플레이하려면, 먼저 게임 데이터를 로딩해야 합니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "べすとまん"
+ ],
+ "publishers": [
+  "べすとまん"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/e3b182bd3fb41ae3799162505fd184f702a4501c/ss_e3b182bd3fb41ae3799162505fd184f702a4501c.600x338.jpg?t=1796918763",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/e3b182bd3fb41ae3799162505fd184f702a4501c/ss_e3b182bd3fb41ae3799162505fd184f702a4501c.1920x1080.jpg?t=1796918763"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/e7ff4654e22ff962950c71ed23b8a51a28965627/ss_e7ff4654e22ff962950c71ed23b8a51a28965627.600x338.jpg?t=1796918763",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/e7ff4654e22ff962950c71ed23b8a51a28965627/ss_e7ff4654e22ff962950c71ed23b8a51a28965627.1920x1080.jpg?t=1796918763"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/e5a12f8019bc9f3826037b7fc7cd8b4f40eba518/ss_e5a12f8019bc9f3826037b7fc7cd8b4f40eba518.600x338.jpg?t=1796918763",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/e5a12f8019bc9f3826037b7fc7cd8b4f40eba518/ss_e5a12f8019bc9f3826037b7fc7cd8b4f40eba518.1920x1080.jpg?t=1796918763"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/4b1ea3105d35fa0fe8ca4374ce085f4d528be5ca/ss_4b1ea3105d35fa0fe8ca4374ce085f4d528be5ca.600x338.jpg?t=1796918763",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/4b1ea3105d35fa0fe8ca4374ce085f4d528be5ca/ss_4b1ea3105d35fa0fe8ca4374ce085f4d528be5ca.1920x1080.jpg?t=1796918763"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/18fdc73ef0c9bb6a853a73aefaa327d67ddf0b3d/ss_18fdc73ef0c9bb6a853a73aefaa327d67ddf0b3d.600x338.jpg?t=1796918763",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/18fdc73ef0c9bb6a853a73aefaa327d67ddf0b3d/ss_18fdc73ef0c9bb6a853a73aefaa327d67ddf0b3d.1920x1080.jpg?t=1796918763"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 (64-bit, version 21H1) or later"
+  ],
+  [
+   "프로세서",
+   "Intel i5+"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Intel HD Graphics 620 or better (DirectX 11 compatible)"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-13T07:59:56.220Z"
+}
