@@ -1,0 +1,83 @@
+{
+ "id": "3875750",
+ "name": "Dumpster Diving Simulator",
+ "description": "섬마을의 쓰레기통을 뒤져 쓰레기를 돈으로 바꾸세요. 찾은 물건을 청소하고 수리해 온라인과 벼룩시장에서 되팔고, 창고 경매를 낙찰받아 안에 든 것을 파세요. PC를 조립하고, 트럭을 업그레이드하고, 집을 사고, 이 모든 걸 라이브로 방송하세요. 빈털터리 이방인에서 섬의 전설로.",
+ "descLang": "ko",
+ "genres": [
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Emre Şahin"
+ ],
+ "publishers": [
+  "Big Play Pera"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/1fb9c7411ba7cfa49feb3bd71b3d48bcde17d8fe/ss_1fb9c7411ba7cfa49feb3bd71b3d48bcde17d8fe.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/1fb9c7411ba7cfa49feb3bd71b3d48bcde17d8fe/ss_1fb9c7411ba7cfa49feb3bd71b3d48bcde17d8fe.1920x1080.jpg?t=1797007757"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/f3ceb21da03a35d9f0462f374dcd903246cef2a6/ss_f3ceb21da03a35d9f0462f374dcd903246cef2a6.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/f3ceb21da03a35d9f0462f374dcd903246cef2a6/ss_f3ceb21da03a35d9f0462f374dcd903246cef2a6.1920x1080.jpg?t=1797007757"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/bf3bc8e7819b798d1f1e4d1841d8b52449e3bb5b/ss_bf3bc8e7819b798d1f1e4d1841d8b52449e3bb5b.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/bf3bc8e7819b798d1f1e4d1841d8b52449e3bb5b/ss_bf3bc8e7819b798d1f1e4d1841d8b52449e3bb5b.1920x1080.jpg?t=1797007757"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/d11be82cbd8289000de5055c840b069b179586ad/ss_d11be82cbd8289000de5055c840b069b179586ad.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/d11be82cbd8289000de5055c840b069b179586ad/ss_d11be82cbd8289000de5055c840b069b179586ad.1920x1080.jpg?t=1797007757"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/a2f512958d4ddf762278e0babde321a6092de788/ss_a2f512958d4ddf762278e0babde321a6092de788.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/a2f512958d4ddf762278e0babde321a6092de788/ss_a2f512958d4ddf762278e0babde321a6092de788.1920x1080.jpg?t=1797007757"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/d1d270bace11ca21a58342abbdec653412a6928b/ss_d1d270bace11ca21a58342abbdec653412a6928b.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/d1d270bace11ca21a58342abbdec653412a6928b/ss_d1d270bace11ca21a58342abbdec653412a6928b.1920x1080.jpg?t=1797007757"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/b278051e0fbad3591863b09850b6a4098caecb6a/ss_b278051e0fbad3591863b09850b6a4098caecb6a.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/b278051e0fbad3591863b09850b6a4098caecb6a/ss_b278051e0fbad3591863b09850b6a4098caecb6a.1920x1080.jpg?t=1797007757"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/c2dd6ace7c63ee9012f7b566866fd09e76434fc0/ss_c2dd6ace7c63ee9012f7b566866fd09e76434fc0.600x338.jpg?t=1797007757",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875750/c2dd6ace7c63ee9012f7b566866fd09e76434fc0/ss_c2dd6ace7c63ee9012f7b566866fd09e76434fc0.1920x1080.jpg?t=1797007757"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-4460 / AMD FX-6300"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GTX 960 / AMD R9 280"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "10 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible sound card"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-14T08:37:47.843Z"
+}

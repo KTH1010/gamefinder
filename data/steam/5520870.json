@@ -1,0 +1,82 @@
+{
+ "id": "5520870",
+ "name": "Carrot Planet",
+ "description": "1~16인 힐링 협동 방치형 자동화 게임. 당근으로 가득한 행성 하나를 통째로 수확해 토끼 모선을 채우세요. 당근을 뽑고, 차량을 몰고, 모든 걸 자동화하고, 주민들과 친구가 되어 보세요. 다 함께 거대한 당근 제국을 건설하세요!",
+ "descLang": "ko",
+ "genres": [
+  "인디"
+ ],
+ "developers": [
+  "Carrot Cult"
+ ],
+ "publishers": [
+  "Carrot Cult"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/d6dc569df984c8b7861e9681db168f32f480ee0f/ss_d6dc569df984c8b7861e9681db168f32f480ee0f.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/d6dc569df984c8b7861e9681db168f32f480ee0f/ss_d6dc569df984c8b7861e9681db168f32f480ee0f.1920x1080.jpg?t=1797236936"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/279fdeacf0681281a7db634fb8b2777644adc15e/ss_279fdeacf0681281a7db634fb8b2777644adc15e.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/279fdeacf0681281a7db634fb8b2777644adc15e/ss_279fdeacf0681281a7db634fb8b2777644adc15e.1920x1080.jpg?t=1797236936"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/b5b611eb4595ea9844c6e7df005ec8d728bf87c7/ss_b5b611eb4595ea9844c6e7df005ec8d728bf87c7.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/b5b611eb4595ea9844c6e7df005ec8d728bf87c7/ss_b5b611eb4595ea9844c6e7df005ec8d728bf87c7.1920x1080.jpg?t=1797236936"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/30d30952d0652d8b367fede3bd625882a235ec95/ss_30d30952d0652d8b367fede3bd625882a235ec95.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/30d30952d0652d8b367fede3bd625882a235ec95/ss_30d30952d0652d8b367fede3bd625882a235ec95.1920x1080.jpg?t=1797236936"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3e21027fca404b2abfe87aaec3df23ef88156611/ss_3e21027fca404b2abfe87aaec3df23ef88156611.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3e21027fca404b2abfe87aaec3df23ef88156611/ss_3e21027fca404b2abfe87aaec3df23ef88156611.1920x1080.jpg?t=1797236936"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/af07f66dac3c5dd1d1a99e0f50a099068334b4f9/ss_af07f66dac3c5dd1d1a99e0f50a099068334b4f9.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/af07f66dac3c5dd1d1a99e0f50a099068334b4f9/ss_af07f66dac3c5dd1d1a99e0f50a099068334b4f9.1920x1080.jpg?t=1797236936"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/2b05e3e1b0a1048f319f9a65b92f4f88c4572117/ss_2b05e3e1b0a1048f319f9a65b92f4f88c4572117.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/2b05e3e1b0a1048f319f9a65b92f4f88c4572117/ss_2b05e3e1b0a1048f319f9a65b92f4f88c4572117.1920x1080.jpg?t=1797236936"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8/ss_f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8.600x338.jpg?t=1797236936",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8/ss_f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8.1920x1080.jpg?t=1797236936"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 11"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-8400 / AMD Ryzen 5 2600"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1650 / AMD Radeon RX 570"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-14T08:37:49.456Z"
+}
