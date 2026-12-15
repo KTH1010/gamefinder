@@ -1,0 +1,76 @@
+{
+ "id": "5150590",
+ "name": "修勾逃生搜打撤",
+ "description": "**Dog Escape: Extraction Shooter** A cute meme‑themed top‑down shooter‑survival game. Step into the paws of a brave pup, scavenge for supplies amid hostile forces and colossal bosses. Hunt for rare loot, upgrade your gear, craft high‑tier weapons, and grow from a nobody into a formidable fighter.",
+ "descLang": "en",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "RPG"
+ ],
+ "developers": [
+  "修勾搜打撤工作室"
+ ],
+ "publishers": [
+  "修勾搜打撤工作室"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/7e9be59adc079edd2a31c8e7baede334eed6f613/ss_7e9be59adc079edd2a31c8e7baede334eed6f613.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/7e9be59adc079edd2a31c8e7baede334eed6f613/ss_7e9be59adc079edd2a31c8e7baede334eed6f613.1920x1080.jpg?t=1797242333"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/61f6f783e09d56a2988bd756e8bfb3bd5146b979/ss_61f6f783e09d56a2988bd756e8bfb3bd5146b979.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/61f6f783e09d56a2988bd756e8bfb3bd5146b979/ss_61f6f783e09d56a2988bd756e8bfb3bd5146b979.1920x1080.jpg?t=1797242333"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/06b0e212bdf98a95fe18f8afbda6b558a3198f05/ss_06b0e212bdf98a95fe18f8afbda6b558a3198f05.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/06b0e212bdf98a95fe18f8afbda6b558a3198f05/ss_06b0e212bdf98a95fe18f8afbda6b558a3198f05.1920x1080.jpg?t=1797242333"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/28cf421c3d0be950216b5c62eb7114a37f238094/ss_28cf421c3d0be950216b5c62eb7114a37f238094.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/28cf421c3d0be950216b5c62eb7114a37f238094/ss_28cf421c3d0be950216b5c62eb7114a37f238094.1920x1080.jpg?t=1797242333"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/86f557c46fefa8c2d6e136f0e1a412cc2376d1e3/ss_86f557c46fefa8c2d6e136f0e1a412cc2376d1e3.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/86f557c46fefa8c2d6e136f0e1a412cc2376d1e3/ss_86f557c46fefa8c2d6e136f0e1a412cc2376d1e3.1920x1080.jpg?t=1797242333"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/12565e6a07ed0fd378a293a21d08278596fff9cd/ss_12565e6a07ed0fd378a293a21d08278596fff9cd.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/12565e6a07ed0fd378a293a21d08278596fff9cd/ss_12565e6a07ed0fd378a293a21d08278596fff9cd.1920x1080.jpg?t=1797242333"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/d5e078e7922c6c55ea25e9afde1f4079d1c4a448/ss_d5e078e7922c6c55ea25e9afde1f4079d1c4a448.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/d5e078e7922c6c55ea25e9afde1f4079d1c4a448/ss_d5e078e7922c6c55ea25e9afde1f4079d1c4a448.1920x1080.jpg?t=1797242333"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/2003e04b5ad69a6932fd45280ed1ff8b8ab628b5/ss_2003e04b5ad69a6932fd45280ed1ff8b8ab628b5.600x338.jpg?t=1797242333",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150590/2003e04b5ad69a6932fd45280ed1ff8b8ab628b5/ss_2003e04b5ad69a6932fd45280ed1ff8b8ab628b5.1920x1080.jpg?t=1797242333"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel Core2 Duo"
+  ],
+  [
+   "메모리",
+   "2 MB RAM"
+  ],
+  [
+   "그래픽",
+   "512M"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-15T14:42:28.455Z"
+}

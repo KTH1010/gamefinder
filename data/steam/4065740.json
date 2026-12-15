@@ -1,0 +1,80 @@
+{
+ "id": "4065740",
+ "name": "Express Rider Simulator",
+ "description": "오토바이 한 대, 끝없는 배달, 그리고 다가오는 월세 납부일. 도시 곳곳의 주소를 찾아 제시간에 배달하고 생활비를 벌어 보세요. 오토바이를 업그레이드하고 라이브 방송으로 팔로워를 모으되, 과속 단속 카메라도 조심하세요.",
+ "descLang": "ko",
+ "genres": [
+  "인디",
+  "레이싱",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "HatinBaba Game Studios"
+ ],
+ "publishers": [
+  "PlayWay S.A."
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/a0f333810027a35470d407112e8c86c5e02868e3/ss_a0f333810027a35470d407112e8c86c5e02868e3.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/a0f333810027a35470d407112e8c86c5e02868e3/ss_a0f333810027a35470d407112e8c86c5e02868e3.1920x1080.jpg?t=1797257429"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/66e661259547a4a5605b40a485a12070df92ab9e/ss_66e661259547a4a5605b40a485a12070df92ab9e.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/66e661259547a4a5605b40a485a12070df92ab9e/ss_66e661259547a4a5605b40a485a12070df92ab9e.1920x1080.jpg?t=1797257429"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/4a0b6d1ad40c3f7bb5781ee049bb4591d7ba382b/ss_4a0b6d1ad40c3f7bb5781ee049bb4591d7ba382b.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/4a0b6d1ad40c3f7bb5781ee049bb4591d7ba382b/ss_4a0b6d1ad40c3f7bb5781ee049bb4591d7ba382b.1920x1080.jpg?t=1797257429"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/1090919445be920c5bed5ce9681990b46a94f075/ss_1090919445be920c5bed5ce9681990b46a94f075.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/1090919445be920c5bed5ce9681990b46a94f075/ss_1090919445be920c5bed5ce9681990b46a94f075.1920x1080.jpg?t=1797257429"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/7e7e76efb9b0f8f93baba75c43f4e99d513d02d1/ss_7e7e76efb9b0f8f93baba75c43f4e99d513d02d1.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/7e7e76efb9b0f8f93baba75c43f4e99d513d02d1/ss_7e7e76efb9b0f8f93baba75c43f4e99d513d02d1.1920x1080.jpg?t=1797257429"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/d887f759f688b5d9e4df724982862470c7ab770b/ss_d887f759f688b5d9e4df724982862470c7ab770b.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/d887f759f688b5d9e4df724982862470c7ab770b/ss_d887f759f688b5d9e4df724982862470c7ab770b.1920x1080.jpg?t=1797257429"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/af9c8f88a3101d1016928a1fcd0b576f74a25710/ss_af9c8f88a3101d1016928a1fcd0b576f74a25710.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/af9c8f88a3101d1016928a1fcd0b576f74a25710/ss_af9c8f88a3101d1016928a1fcd0b576f74a25710.1920x1080.jpg?t=1797257429"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/9aa1c48aa0b16b6ad7237af7b98fe7aa33a40d9e/ss_9aa1c48aa0b16b6ad7237af7b98fe7aa33a40d9e.600x338.jpg?t=1797257429",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/9aa1c48aa0b16b6ad7237af7b98fe7aa33a40d9e/ss_9aa1c48aa0b16b6ad7237af7b98fe7aa33a40d9e.1920x1080.jpg?t=1797257429"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows (64-bit) 10"
+  ],
+  [
+   "프로세서",
+   "i5 3rd gen / RYZEN 5 2nd gen"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GTX 1050 Ti / AMD R9 270X"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "5 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-15T14:42:35.168Z"
+}

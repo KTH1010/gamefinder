@@ -1,0 +1,78 @@
+{
+ "id": "5533400",
+ "name": "Dropnauts",
+ "description": "분대를 내려보내고 착륙장을 지키면 그 주위로 식민지가 자라납니다. 일일이 관리할 필요도, 건물 하나 직접 놓을 필요도 없습니다. 스스로 엄폐하고, 측면을 돌고, 부상병을 끌어내는 병사들로 지켜 내세요. 싱글 또는 2~4인 협동.",
+ "descLang": "ko",
+ "genres": [
+  "전략"
+ ],
+ "developers": [
+  "KAL Foundry"
+ ],
+ "publishers": [
+  "KAL Foundry"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/428d77b358b53baaf730618f0c0ca07603225170/ss_428d77b358b53baaf730618f0c0ca07603225170.600x338.jpg?t=1797271287",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/428d77b358b53baaf730618f0c0ca07603225170/ss_428d77b358b53baaf730618f0c0ca07603225170.1920x1080.jpg?t=1797271287"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/da924287629a2c9425fb63b578ecda66256e1b5e/ss_da924287629a2c9425fb63b578ecda66256e1b5e.600x338.jpg?t=1797271287",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/da924287629a2c9425fb63b578ecda66256e1b5e/ss_da924287629a2c9425fb63b578ecda66256e1b5e.1920x1080.jpg?t=1797271287"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/56dbb2038822247643899991d7e29b2041407931/ss_56dbb2038822247643899991d7e29b2041407931.600x338.jpg?t=1797271287",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/56dbb2038822247643899991d7e29b2041407931/ss_56dbb2038822247643899991d7e29b2041407931.1920x1080.jpg?t=1797271287"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/8988155c2bfd070a1520b2a70b55b3fa29cd73c2/ss_8988155c2bfd070a1520b2a70b55b3fa29cd73c2.600x338.jpg?t=1797271287",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/8988155c2bfd070a1520b2a70b55b3fa29cd73c2/ss_8988155c2bfd070a1520b2a70b55b3fa29cd73c2.1920x1080.jpg?t=1797271287"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/54593f9f6d41c12a10b91bc1d1b66c45a71f168f/ss_54593f9f6d41c12a10b91bc1d1b66c45a71f168f.600x338.jpg?t=1797271287",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/54593f9f6d41c12a10b91bc1d1b66c45a71f168f/ss_54593f9f6d41c12a10b91bc1d1b66c45a71f168f.1920x1080.jpg?t=1797271287"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/84aaaadda1b109e79df2ceac06619aeed5e9cf56/ss_84aaaadda1b109e79df2ceac06619aeed5e9cf56.600x338.jpg?t=1797271287",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/84aaaadda1b109e79df2ceac06619aeed5e9cf56/ss_84aaaadda1b109e79df2ceac06619aeed5e9cf56.1920x1080.jpg?t=1797271287"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64비트"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-4590 / AMD FX-8350 (4코어, 3.0 GHz)"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 960 / AMD Radeon RX 470 / Intel Iris Xe, 2 GB VRAM, WebGL 2 지원"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX 호환"
+  ],
+  [
+   "추가 사항",
+   "WebGL 2를 지원하는 GPU와 최신 드라이버 필요"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-15T14:42:30.104Z"
+}
