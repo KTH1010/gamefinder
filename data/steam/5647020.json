@@ -1,0 +1,89 @@
+{
+ "id": "5647020",
+ "name": "Gallows Tide",
+ "description": "1715년, 나소. 물이 새는 슬루프에서 해적왕으로 올라서는 해적 액션 로그라이트. 일제 사격을 주고받고, 해안 요새를 돌파하고, 나포할 배에 승선해 끝없는 섬들을 누비며 싸우세요. 전설이 끝나면 바다는 맡겨 두지 않은 모든 것을 가져갑니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "REVENANT MACHINE_"
+ ],
+ "publishers": [
+  "REVENANT MACHINE_"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/584392a8674d4599959b9899ce9fc36cc4483e92/ss_584392a8674d4599959b9899ce9fc36cc4483e92.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/584392a8674d4599959b9899ce9fc36cc4483e92/ss_584392a8674d4599959b9899ce9fc36cc4483e92.1920x1080.jpg?t=1797300380"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/6337a4fccb55f372e0d78cd6f7dc5a03166573c3/ss_6337a4fccb55f372e0d78cd6f7dc5a03166573c3.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/6337a4fccb55f372e0d78cd6f7dc5a03166573c3/ss_6337a4fccb55f372e0d78cd6f7dc5a03166573c3.1920x1080.jpg?t=1797300380"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/ca4bf66c6579f993b110da07753af1b273d43869/ss_ca4bf66c6579f993b110da07753af1b273d43869.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/ca4bf66c6579f993b110da07753af1b273d43869/ss_ca4bf66c6579f993b110da07753af1b273d43869.1920x1080.jpg?t=1797300380"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/39c8731dc2d22aa67a899e22d8d4d5282080f585/ss_39c8731dc2d22aa67a899e22d8d4d5282080f585.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/39c8731dc2d22aa67a899e22d8d4d5282080f585/ss_39c8731dc2d22aa67a899e22d8d4d5282080f585.1920x1080.jpg?t=1797300380"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/5565e6131c91d5cfa53788e331a44ae128981938/ss_5565e6131c91d5cfa53788e331a44ae128981938.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/5565e6131c91d5cfa53788e331a44ae128981938/ss_5565e6131c91d5cfa53788e331a44ae128981938.1920x1080.jpg?t=1797300380"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/d3ededeb6356d0b12f6ac5a59a7c92703c7553c8/ss_d3ededeb6356d0b12f6ac5a59a7c92703c7553c8.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/d3ededeb6356d0b12f6ac5a59a7c92703c7553c8/ss_d3ededeb6356d0b12f6ac5a59a7c92703c7553c8.1920x1080.jpg?t=1797300380"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/2ecacdaa6c92a0036580820cb9eabd2410b95f49/ss_2ecacdaa6c92a0036580820cb9eabd2410b95f49.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/2ecacdaa6c92a0036580820cb9eabd2410b95f49/ss_2ecacdaa6c92a0036580820cb9eabd2410b95f49.1920x1080.jpg?t=1797300380"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/68204971511fe8a0107d0de45a5a1965861fe2a8/ss_68204971511fe8a0107d0de45a5a1965861fe2a8.600x338.jpg?t=1797300380",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647020/68204971511fe8a0107d0de45a5a1965861fe2a8/ss_68204971511fe8a0107d0de45a5a1965861fe2a8.1920x1080.jpg?t=1797300380"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-6600 / AMD Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1050 Ti (4 GB) / AMD Radeon RX 570"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "6 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "integrated or higher"
+  ],
+  [
+   "추가 사항",
+   "Single-player. An internet connection is only needed for the optional Contested Waters online mode."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-16T08:57:05.537Z"
+}
