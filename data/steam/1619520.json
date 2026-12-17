@@ -1,0 +1,83 @@
+{
+ "id": "1619520",
+ "name": "Cross Blitz",
+ "description": "Cross Blitz is a unique RPG deckbuilder featuring fast-paced tactical combat with loads of cards to collect and synergies to wield. Explore, level up, craft new cards and build the perfect decks as you carve your own path to victory!",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "인디",
+  "RPG",
+  "전략"
+ ],
+ "developers": [
+  "Tako Boy Studios LLC"
+ ],
+ "publishers": [
+  "The Arcade Crew",
+  "Gamirror Games",
+  "Dotemu"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/b203ee775faed6abe93239fb78ec83ce28f59888/ss_b203ee775faed6abe93239fb78ec83ce28f59888.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/b203ee775faed6abe93239fb78ec83ce28f59888/ss_b203ee775faed6abe93239fb78ec83ce28f59888.1920x1080.jpg?t=1796911513"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/d3a5a2c2cac9f2168fdf61906c213ff6a5a0958b/ss_d3a5a2c2cac9f2168fdf61906c213ff6a5a0958b.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/d3a5a2c2cac9f2168fdf61906c213ff6a5a0958b/ss_d3a5a2c2cac9f2168fdf61906c213ff6a5a0958b.1920x1080.jpg?t=1796911513"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/c29454619fbd1a94fed2c1809a97ad872ed724c9/ss_c29454619fbd1a94fed2c1809a97ad872ed724c9.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/c29454619fbd1a94fed2c1809a97ad872ed724c9/ss_c29454619fbd1a94fed2c1809a97ad872ed724c9.1920x1080.jpg?t=1796911513"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/5a4f2ee44e1ed080d3a59e943dc5e54daf29c6b9/ss_5a4f2ee44e1ed080d3a59e943dc5e54daf29c6b9.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/5a4f2ee44e1ed080d3a59e943dc5e54daf29c6b9/ss_5a4f2ee44e1ed080d3a59e943dc5e54daf29c6b9.1920x1080.jpg?t=1796911513"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/a70ef01da49c89acb58d76ad7deca3eff62f5521/ss_a70ef01da49c89acb58d76ad7deca3eff62f5521.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/a70ef01da49c89acb58d76ad7deca3eff62f5521/ss_a70ef01da49c89acb58d76ad7deca3eff62f5521.1920x1080.jpg?t=1796911513"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/32b35f74fefc1b5e69e655a6d1124f159121b596/ss_32b35f74fefc1b5e69e655a6d1124f159121b596.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/32b35f74fefc1b5e69e655a6d1124f159121b596/ss_32b35f74fefc1b5e69e655a6d1124f159121b596.1920x1080.jpg?t=1796911513"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/214529566a1ffc0ec1cb566b2b86cf9d65ae8680/ss_214529566a1ffc0ec1cb566b2b86cf9d65ae8680.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/214529566a1ffc0ec1cb566b2b86cf9d65ae8680/ss_214529566a1ffc0ec1cb566b2b86cf9d65ae8680.1920x1080.jpg?t=1796911513"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/bd7af000938b8f7f84f65b22f0a12bf0569bca2a/ss_bd7af000938b8f7f84f65b22f0a12bf0569bca2a.600x338.jpg?t=1796911513",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619520/bd7af000938b8f7f84f65b22f0a12bf0569bca2a/ss_bd7af000938b8f7f84f65b22f0a12bf0569bca2a.1920x1080.jpg?t=1796911513"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel Core 2 Duo E6750 or AMD Phenom II X2 550"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GT 320, 1 GB or AMD Radeon HD 6570, 1 GB"
+  ],
+  [
+   "저장 공간",
+   "600 MB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "Low 1080p @ 60 FPS"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-17T22:50:24.944Z"
+}
