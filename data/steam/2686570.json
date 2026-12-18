@@ -1,0 +1,77 @@
+{
+ "id": "2686570",
+ "name": "왈츠앤잼",
+ "description": "「왈츠앤잼」은 7대 죄악을 독특한 감성으로 재해석해 빚어낸 사후세계를 배경으로, 순진한 영혼 ‘왈츠’와 사랑스러운 강아지 ‘잼’의 모험을 그린 싱글플레이어 액션 어드벤처 플랫포머입니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "캐주얼"
+ ],
+ "developers": [
+  "Flyway Games, Inc."
+ ],
+ "publishers": [
+  "Flyway Games, Inc.",
+  "KRAFTON, Inc."
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/875f336174e9d1beed2df479b1c5c4a60a79c2df/ss_875f336174e9d1beed2df479b1c5c4a60a79c2df.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/875f336174e9d1beed2df479b1c5c4a60a79c2df/ss_875f336174e9d1beed2df479b1c5c4a60a79c2df.1920x1080.jpg?t=1796709170"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/bc318e5388b7d85795232f74d671c008a468342f/ss_bc318e5388b7d85795232f74d671c008a468342f.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/bc318e5388b7d85795232f74d671c008a468342f/ss_bc318e5388b7d85795232f74d671c008a468342f.1920x1080.jpg?t=1796709170"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/a0d651500e44f2739df6c89aec5932929e90834c/ss_a0d651500e44f2739df6c89aec5932929e90834c.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/a0d651500e44f2739df6c89aec5932929e90834c/ss_a0d651500e44f2739df6c89aec5932929e90834c.1920x1080.jpg?t=1796709170"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/8d799a84d09504815a4853cbdb329b8c3a32a2de/ss_8d799a84d09504815a4853cbdb329b8c3a32a2de.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/8d799a84d09504815a4853cbdb329b8c3a32a2de/ss_8d799a84d09504815a4853cbdb329b8c3a32a2de.1920x1080.jpg?t=1796709170"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/0012a88a24f2c250d52d1842428ebc3e94d9e497/ss_0012a88a24f2c250d52d1842428ebc3e94d9e497.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/0012a88a24f2c250d52d1842428ebc3e94d9e497/ss_0012a88a24f2c250d52d1842428ebc3e94d9e497.1920x1080.jpg?t=1796709170"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/2d206ea2c578b747f638f61ec684720315f6fbc0/ss_2d206ea2c578b747f638f61ec684720315f6fbc0.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/2d206ea2c578b747f638f61ec684720315f6fbc0/ss_2d206ea2c578b747f638f61ec684720315f6fbc0.1920x1080.jpg?t=1796709170"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/416430f73691e6499efadd03d39ebc59af3e49ef/ss_416430f73691e6499efadd03d39ebc59af3e49ef.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/416430f73691e6499efadd03d39ebc59af3e49ef/ss_416430f73691e6499efadd03d39ebc59af3e49ef.1920x1080.jpg?t=1796709170"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/6b626e8caa4d4367ac8ea90b5eb66252062e7929/ss_6b626e8caa4d4367ac8ea90b5eb66252062e7929.600x338.jpg?t=1796709170",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/6b626e8caa4d4367ac8ea90b5eb66252062e7929/ss_6b626e8caa4d4367ac8ea90b5eb66252062e7929.1920x1080.jpg?t=1796709170"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10/11"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-6500, Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GTX 1050, RX 560"
+  ],
+  [
+   "저장 공간",
+   "7 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-18T22:51:26.018Z"
+}

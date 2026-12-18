@@ -1,0 +1,77 @@
+{
+ "id": "846870",
+ "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+ "description": "유카-레일리 그리고 불가능의 소굴은 ‘동키콩 컨트리’의 핵심적이며 창의적인 팀원들이 만든 새로운 플랫폼 어드벤처 게임입니다. 개성있는 친구와 듀오가 되어 놀라운 2.5D 레벨을 헤쳐나가며 비밀과 놀라움으로 가득한 퍼즐 3D 오버월드를 탐험하세요!",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "캐주얼",
+  "인디"
+ ],
+ "developers": [
+  "Playtonic Games"
+ ],
+ "publishers": [
+  "Playtonic Friends"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/bcc2244609c7aba4ae2ac17a5e9b08457f9b3471/ss_bcc2244609c7aba4ae2ac17a5e9b08457f9b3471.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/bcc2244609c7aba4ae2ac17a5e9b08457f9b3471/ss_bcc2244609c7aba4ae2ac17a5e9b08457f9b3471.1920x1080.jpg?t=1797521682"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/d47e29cf746a8026e93bc2a825addc6ec34418c0/ss_d47e29cf746a8026e93bc2a825addc6ec34418c0.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/d47e29cf746a8026e93bc2a825addc6ec34418c0/ss_d47e29cf746a8026e93bc2a825addc6ec34418c0.1920x1080.jpg?t=1797521682"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/4b4d4766a6f139e6d2035b5c2641bdf078056a0c/ss_4b4d4766a6f139e6d2035b5c2641bdf078056a0c.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/4b4d4766a6f139e6d2035b5c2641bdf078056a0c/ss_4b4d4766a6f139e6d2035b5c2641bdf078056a0c.1920x1080.jpg?t=1797521682"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/45ec09e4ec26b6cb9fbd212e63a9a19fa3916250/ss_45ec09e4ec26b6cb9fbd212e63a9a19fa3916250.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/45ec09e4ec26b6cb9fbd212e63a9a19fa3916250/ss_45ec09e4ec26b6cb9fbd212e63a9a19fa3916250.1920x1080.jpg?t=1797521682"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_a116eb20d9568e40510a03ec3df55878ea6aa40d.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_a116eb20d9568e40510a03ec3df55878ea6aa40d.1920x1080.jpg?t=1797521682"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_620f8a01e2d2d8fc5698ca0efff30a628edf00fd.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_620f8a01e2d2d8fc5698ca0efff30a628edf00fd.1920x1080.jpg?t=1797521682"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_87b1b8cd91d09c755d4f0ecd7592d6b4794a0aee.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_87b1b8cd91d09c755d4f0ecd7592d6b4794a0aee.1920x1080.jpg?t=1797521682"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_65d4ae5cdb2a2724f486d61d93e3aa93f83f355f.600x338.jpg?t=1797521682",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/ss_65d4ae5cdb2a2724f486d61d93e3aa93f83f355f.1920x1080.jpg?t=1797521682"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7 SP1 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-2125 or AMD A8-6600K"
+  ],
+  [
+   "메모리",
+   "6 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce GTX 650 or Radeon HD 5770"
+  ],
+  [
+   "저장 공간",
+   "6 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-18T22:51:15.792Z"
+}

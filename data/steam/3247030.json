@@ -1,0 +1,86 @@
+{
+ "id": "3247030",
+ "name": "Rhell: Warped Worlds & Troubled Times",
+ "description": "Create unique spells by combining magical runes to solve puzzles your way. Transform objects, manipulate time, and discover the mysteries of a world where everyone has vanished, leaving only 12 people behind. Every puzzle has multiple solutions - if you can imagine it, you can probably do it.",
+ "descLang": "en",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "캐주얼",
+  "RPG",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "SlugGlove"
+ ],
+ "publishers": [
+  "Yogscast Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/24c1fe1d658613ff412cbbd24f32697bb0d86d29/ss_24c1fe1d658613ff412cbbd24f32697bb0d86d29.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/24c1fe1d658613ff412cbbd24f32697bb0d86d29/ss_24c1fe1d658613ff412cbbd24f32697bb0d86d29.1920x1080.jpg?t=1784904176"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/037cb12737d43fd693726870baaec00426b35604/ss_037cb12737d43fd693726870baaec00426b35604.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/037cb12737d43fd693726870baaec00426b35604/ss_037cb12737d43fd693726870baaec00426b35604.1920x1080.jpg?t=1784904176"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/57ff594e3df3c0f543061aafa5abc168ea2605a5/ss_57ff594e3df3c0f543061aafa5abc168ea2605a5.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/57ff594e3df3c0f543061aafa5abc168ea2605a5/ss_57ff594e3df3c0f543061aafa5abc168ea2605a5.1920x1080.jpg?t=1784904176"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/53934d1bf407a7b9ef3a1cbca84c9b06f796f098/ss_53934d1bf407a7b9ef3a1cbca84c9b06f796f098.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/53934d1bf407a7b9ef3a1cbca84c9b06f796f098/ss_53934d1bf407a7b9ef3a1cbca84c9b06f796f098.1920x1080.jpg?t=1784904176"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/9bd4059e38ff49eabb71c6e2f752926d3a62fea8/ss_9bd4059e38ff49eabb71c6e2f752926d3a62fea8.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/9bd4059e38ff49eabb71c6e2f752926d3a62fea8/ss_9bd4059e38ff49eabb71c6e2f752926d3a62fea8.1920x1080.jpg?t=1784904176"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/db1a665805b933b4b27779868a5147cd9c531566/ss_db1a665805b933b4b27779868a5147cd9c531566.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/db1a665805b933b4b27779868a5147cd9c531566/ss_db1a665805b933b4b27779868a5147cd9c531566.1920x1080.jpg?t=1784904176"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/ddf61909e2df67374ea93940a8041f01e3a08fe6/ss_ddf61909e2df67374ea93940a8041f01e3a08fe6.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/ddf61909e2df67374ea93940a8041f01e3a08fe6/ss_ddf61909e2df67374ea93940a8041f01e3a08fe6.1920x1080.jpg?t=1784904176"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/00a222b8e977850078385e74fac3cf6b9bd68e07/ss_00a222b8e977850078385e74fac3cf6b9bd68e07.600x338.jpg?t=1784904176",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/00a222b8e977850078385e74fac3cf6b9bd68e07/ss_00a222b8e977850078385e74fac3cf6b9bd68e07.1920x1080.jpg?t=1784904176"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 11"
+  ],
+  [
+   "프로세서",
+   "Intel 6th generation / Ryzen 5 1600 or Higher"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Dedicated graphics card"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "On Board Sound"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-18T22:51:31.060Z"
+}

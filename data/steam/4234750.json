@@ -1,0 +1,86 @@
+{
+ "id": "4234750",
+ "name": "괴수 공주：어셈블! 슈・슈・슈퍼 서바이벌",
+ "description": "환상 공간을 탐색하고, 적을 쓰러뜨려라! 살아남아라! 탈출할 방법을 찾아낼 때까지. 캐릭터의 특성에 맞춰 다양한 무기, 능력, 아이템 중에서 선택하고, 생존을 위한 힘을 갖추자. 빠른 템포의 로그라이크 생존 게임!",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "캐주얼",
+  "인디"
+ ],
+ "developers": [
+  "硬猿団 O.U.E.N. Apes",
+  "PantyParrot"
+ ],
+ "publishers": [
+  "Mango Party",
+  "PantyParrot"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/3d8f6975ab4f9d9918bea7f2f213eb748eff2f83/ss_3d8f6975ab4f9d9918bea7f2f213eb748eff2f83.600x338.jpg?t=1797474517",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/3d8f6975ab4f9d9918bea7f2f213eb748eff2f83/ss_3d8f6975ab4f9d9918bea7f2f213eb748eff2f83.1920x1080.jpg?t=1797474517"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/f125d5edec5782837f320cd3a1a64ddccf6145e5/ss_f125d5edec5782837f320cd3a1a64ddccf6145e5.600x338.jpg?t=1797474517",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/f125d5edec5782837f320cd3a1a64ddccf6145e5/ss_f125d5edec5782837f320cd3a1a64ddccf6145e5.1920x1080.jpg?t=1797474517"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7f2ca236efcf97b33f607eb4e2799f9adc38b9d4/ss_7f2ca236efcf97b33f607eb4e2799f9adc38b9d4.600x338.jpg?t=1797474517",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7f2ca236efcf97b33f607eb4e2799f9adc38b9d4/ss_7f2ca236efcf97b33f607eb4e2799f9adc38b9d4.1920x1080.jpg?t=1797474517"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/ef0077b180750152acd3dbc83a5d9b3f88de1818/ss_ef0077b180750152acd3dbc83a5d9b3f88de1818.600x338.jpg?t=1797474517",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/ef0077b180750152acd3dbc83a5d9b3f88de1818/ss_ef0077b180750152acd3dbc83a5d9b3f88de1818.1920x1080.jpg?t=1797474517"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/fd084bab908722c05274b8c687171e312a001e51/ss_fd084bab908722c05274b8c687171e312a001e51.600x338.jpg?t=1797474517",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/fd084bab908722c05274b8c687171e312a001e51/ss_fd084bab908722c05274b8c687171e312a001e51.1920x1080.jpg?t=1797474517"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/6a467f032f961dcd257e5df2906d2ab7661f4b93/ss_6a467f032f961dcd257e5df2906d2ab7661f4b93.600x338.jpg?t=1797474517",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/6a467f032f961dcd257e5df2906d2ab7661f4b93/ss_6a467f032f961dcd257e5df2906d2ab7661f4b93.1920x1080.jpg?t=1797474517"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/a7c9cfde512a92359c8975e87c27e220399a11d7/ss_a7c9cfde512a92359c8975e87c27e220399a11d7.600x338.jpg?t=1797474517",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/a7c9cfde512a92359c8975e87c27e220399a11d7/ss_a7c9cfde512a92359c8975e87c27e220399a11d7.1920x1080.jpg?t=1797474517"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10+"
+  ],
+  [
+   "프로세서",
+   "Intel® Core™ i5 10th gen or above"
+  ],
+  [
+   "메모리",
+   "16 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce® GTX 960 4GB or above"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "Windows Compatible Audio Device"
+  ],
+  [
+   "추가 사항",
+   "dGPU recommended"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-18T22:51:10.956Z"
+}

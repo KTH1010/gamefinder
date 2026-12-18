@@ -1,0 +1,84 @@
+{
+ "id": "4668220",
+ "name": "Farm Factory Simulator",
+ "description": "Grow crops, automate production, and manage your own store. Turn fresh harvests into valuable products and create a wide range of goods. Optimize your workflow with efficient production chains and smart business decisions. Expand your facilities and build the fully automated farm-to-market business.",
+ "descLang": "en",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Bewolba Studios"
+ ],
+ "publishers": [
+  "Bewolba Studios"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/f90ebeba6023a0ae0492cf1bf38ce06627f60fe6/ss_f90ebeba6023a0ae0492cf1bf38ce06627f60fe6.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/f90ebeba6023a0ae0492cf1bf38ce06627f60fe6/ss_f90ebeba6023a0ae0492cf1bf38ce06627f60fe6.1920x1080.jpg?t=1797577496"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/b489d43c6172e6971df93598e0dc0903a7f8d301/ss_b489d43c6172e6971df93598e0dc0903a7f8d301.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/b489d43c6172e6971df93598e0dc0903a7f8d301/ss_b489d43c6172e6971df93598e0dc0903a7f8d301.1920x1080.jpg?t=1797577496"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/33644f40ebd87fde128b0a9ebc17931b029f6dfe/ss_33644f40ebd87fde128b0a9ebc17931b029f6dfe.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/33644f40ebd87fde128b0a9ebc17931b029f6dfe/ss_33644f40ebd87fde128b0a9ebc17931b029f6dfe.1920x1080.jpg?t=1797577496"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/03ebd415f9f38f26cfd4b07db9ad712f3db0a868/ss_03ebd415f9f38f26cfd4b07db9ad712f3db0a868.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/03ebd415f9f38f26cfd4b07db9ad712f3db0a868/ss_03ebd415f9f38f26cfd4b07db9ad712f3db0a868.1920x1080.jpg?t=1797577496"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/b2bbc1304c4b0d0aa809717c5fdaf089312bf3d5/ss_b2bbc1304c4b0d0aa809717c5fdaf089312bf3d5.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/b2bbc1304c4b0d0aa809717c5fdaf089312bf3d5/ss_b2bbc1304c4b0d0aa809717c5fdaf089312bf3d5.1920x1080.jpg?t=1797577496"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/79607b44430c872fa3cd8a69f98b754645652159/ss_79607b44430c872fa3cd8a69f98b754645652159.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/79607b44430c872fa3cd8a69f98b754645652159/ss_79607b44430c872fa3cd8a69f98b754645652159.1920x1080.jpg?t=1797577496"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/8bfde8710842e037570f5cc9cf78d540100c229f/ss_8bfde8710842e037570f5cc9cf78d540100c229f.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/8bfde8710842e037570f5cc9cf78d540100c229f/ss_8bfde8710842e037570f5cc9cf78d540100c229f.1920x1080.jpg?t=1797577496"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/b709ec4d1f55ee5a9d8a395b3042884b69b710a3/ss_b709ec4d1f55ee5a9d8a395b3042884b69b710a3.600x338.jpg?t=1797577496",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/b709ec4d1f55ee5a9d8a395b3042884b69b710a3/ss_b709ec4d1f55ee5a9d8a395b3042884b69b710a3.1920x1080.jpg?t=1797577496"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64bit"
+  ],
+  [
+   "프로세서",
+   "AMD Ryzen 5 1600 / Intel Core i5-8400"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce GTX 970"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "10 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-18T22:51:07.596Z"
+}

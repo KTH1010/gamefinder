@@ -1,0 +1,81 @@
+{
+ "id": "5457010",
+ "name": "777용사 ~시간을 거스르는 자~",
+ "description": "777용사는 파칭코의 가슴 뛰는 순간들을 그대로 담아낸 도트 감성 방치형 RPG입니다! 물론! 파칭코를 아예 모르시는 분들도 충분히 즐길 수 있도록 만들어져 있으니 안심해주세요! 조작도 매우 간단! 현금이 오가는 도박 요소는 전혀 없고, 쓰는 재화는 오직! 게임 안에서 버는 소울 뿐 입니다!",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "RPG",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Deadcat123"
+ ],
+ "publishers": [
+  "DOPAMINE GAMES"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/908c426531be7593cef9e37e882231e2f17a3469/ss_908c426531be7593cef9e37e882231e2f17a3469.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/908c426531be7593cef9e37e882231e2f17a3469/ss_908c426531be7593cef9e37e882231e2f17a3469.1920x1080.jpg?t=1797498189"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/8b7d7c72aebc9b986dbedd5fbfa107127007674c/ss_8b7d7c72aebc9b986dbedd5fbfa107127007674c.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/8b7d7c72aebc9b986dbedd5fbfa107127007674c/ss_8b7d7c72aebc9b986dbedd5fbfa107127007674c.1920x1080.jpg?t=1797498189"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/37716de28539dd67bddae845034d144e8c77b7d5/ss_37716de28539dd67bddae845034d144e8c77b7d5.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/37716de28539dd67bddae845034d144e8c77b7d5/ss_37716de28539dd67bddae845034d144e8c77b7d5.1920x1080.jpg?t=1797498189"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/23d76a3d7f398ab57c32d0622cd5e3e06cc65f8d/ss_23d76a3d7f398ab57c32d0622cd5e3e06cc65f8d.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/23d76a3d7f398ab57c32d0622cd5e3e06cc65f8d/ss_23d76a3d7f398ab57c32d0622cd5e3e06cc65f8d.1920x1080.jpg?t=1797498189"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/eb8fa20287cc8907ad310ffaa72acb790efb92a9/ss_eb8fa20287cc8907ad310ffaa72acb790efb92a9.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/eb8fa20287cc8907ad310ffaa72acb790efb92a9/ss_eb8fa20287cc8907ad310ffaa72acb790efb92a9.1920x1080.jpg?t=1797498189"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/1c34d0a7815f4b158de07b42942a1ec2ab1db369/ss_1c34d0a7815f4b158de07b42942a1ec2ab1db369.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/1c34d0a7815f4b158de07b42942a1ec2ab1db369/ss_1c34d0a7815f4b158de07b42942a1ec2ab1db369.1920x1080.jpg?t=1797498189"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/2acb3e204b7db31a36410fae60d859178f6816c5/ss_2acb3e204b7db31a36410fae60d859178f6816c5.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/2acb3e204b7db31a36410fae60d859178f6816c5/ss_2acb3e204b7db31a36410fae60d859178f6816c5.1920x1080.jpg?t=1797498189"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/d1d8000a1a886db03442db5946694bbc80f19ed4/ss_d1d8000a1a886db03442db5946694bbc80f19ed4.600x338.jpg?t=1797498189",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/d1d8000a1a886db03442db5946694bbc80f19ed4/ss_d1d8000a1a886db03442db5946694bbc80f19ed4.1920x1080.jpg?t=1797498189"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64비트 (버전 1709 이상)"
+  ],
+  [
+   "프로세서",
+   "2코어 4스레드 (i3-6100 또는 Ryzen 3 1200 수준)"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "DirectX 12를 지원하는 내장 그래픽 (Intel UHD 620 수준)"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-18T22:51:05.869Z"
+}
