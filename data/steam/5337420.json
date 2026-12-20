@@ -1,0 +1,81 @@
+{
+ "id": "5337420",
+ "name": "Hardpack Rally",
+ "description": "Slide an old two-door through the woods in a 121-stage arcade rally career. Build your own stages, race a friend in split screen or hand them a phone to call the next corner. When you’re done chasing times, take the Endless Road.",
+ "descLang": "en",
+ "genres": [
+  "인디",
+  "레이싱",
+  "스포츠",
+  "앞서 해보기"
+ ],
+ "developers": [
+  "Andre Gomes"
+ ],
+ "publishers": [
+  "Little Top Creations"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/0373208766027e221af036f7987ed6127d1e2ecb/ss_0373208766027e221af036f7987ed6127d1e2ecb.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/0373208766027e221af036f7987ed6127d1e2ecb/ss_0373208766027e221af036f7987ed6127d1e2ecb.1920x1080.jpg?t=1797582383"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/9884d99b85a3d533f7cecaf21bff350b6f6bb9c8/ss_9884d99b85a3d533f7cecaf21bff350b6f6bb9c8.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/9884d99b85a3d533f7cecaf21bff350b6f6bb9c8/ss_9884d99b85a3d533f7cecaf21bff350b6f6bb9c8.1920x1080.jpg?t=1797582383"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/6ea1e6476e43045a5243b14ac7fe6c6269cbc693/ss_6ea1e6476e43045a5243b14ac7fe6c6269cbc693.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/6ea1e6476e43045a5243b14ac7fe6c6269cbc693/ss_6ea1e6476e43045a5243b14ac7fe6c6269cbc693.1920x1080.jpg?t=1797582383"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/ad7c3add5f12d5242a45c9ecfb12fd7a2269e28f/ss_ad7c3add5f12d5242a45c9ecfb12fd7a2269e28f.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/ad7c3add5f12d5242a45c9ecfb12fd7a2269e28f/ss_ad7c3add5f12d5242a45c9ecfb12fd7a2269e28f.1920x1080.jpg?t=1797582383"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/8ee7bbfeeb941d0dd8b5fc1c89223857cfbb98f5/ss_8ee7bbfeeb941d0dd8b5fc1c89223857cfbb98f5.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/8ee7bbfeeb941d0dd8b5fc1c89223857cfbb98f5/ss_8ee7bbfeeb941d0dd8b5fc1c89223857cfbb98f5.1920x1080.jpg?t=1797582383"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/5bbbb221db1b918fe388986ab830cb69d8d14fa8/ss_5bbbb221db1b918fe388986ab830cb69d8d14fa8.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/5bbbb221db1b918fe388986ab830cb69d8d14fa8/ss_5bbbb221db1b918fe388986ab830cb69d8d14fa8.1920x1080.jpg?t=1797582383"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/3a1c705ed74a9a024ac2f6bbb1184832dcb06ae4/ss_3a1c705ed74a9a024ac2f6bbb1184832dcb06ae4.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/3a1c705ed74a9a024ac2f6bbb1184832dcb06ae4/ss_3a1c705ed74a9a024ac2f6bbb1184832dcb06ae4.1920x1080.jpg?t=1797582383"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/2c1abaed094ce2115c36f8db4a7cf43a499b2c5d/ss_2c1abaed094ce2115c36f8db4a7cf43a499b2c5d.600x338.jpg?t=1797582383",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/2c1abaed094ce2115c36f8db4a7cf43a499b2c5d/ss_2c1abaed094ce2115c36f8db4a7cf43a499b2c5d.1920x1080.jpg?t=1797582383"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-4460 or AMD Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 560 with 4 GB VRAM"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "Requires a graphics driver with Vulkan support. Lower graphics settings may be needed on minimum-spec hardware. System requirements are provisional and may change during Early Access."
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-20T22:26:33.710Z"
+}

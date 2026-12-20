@@ -1,0 +1,83 @@
+{
+ "id": "4522670",
+ "name": "PBA Pro Bowling 2027",
+ "description": "Dominate the lanes in the most realistic bowling game ever! Enhanced true-to-life ball and pin physics make every shot feel real. Forge your legacy in PBA Tour Mode, then dominate Online Leagues, Ranked Play, and Online Tournaments to defend your title. This is where champions are made.",
+ "descLang": "en",
+ "genres": [
+  "시뮬레이션",
+  "스포츠"
+ ],
+ "developers": [
+  "FarSight Studios"
+ ],
+ "publishers": [
+  "FarSight Studios"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/e8b878352c65718452685fb1b44080a68ab844bf/ss_e8b878352c65718452685fb1b44080a68ab844bf.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/e8b878352c65718452685fb1b44080a68ab844bf/ss_e8b878352c65718452685fb1b44080a68ab844bf.1920x1080.jpg?t=1797530781"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/069d1f7552ad511f00d765f70dd87c51e316a8ab/ss_069d1f7552ad511f00d765f70dd87c51e316a8ab.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/069d1f7552ad511f00d765f70dd87c51e316a8ab/ss_069d1f7552ad511f00d765f70dd87c51e316a8ab.1920x1080.jpg?t=1797530781"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/186776a1a568f21562f2fdf464703ed3f8a3ecc7/ss_186776a1a568f21562f2fdf464703ed3f8a3ecc7.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/186776a1a568f21562f2fdf464703ed3f8a3ecc7/ss_186776a1a568f21562f2fdf464703ed3f8a3ecc7.1920x1080.jpg?t=1797530781"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/6645d744f21ee48bfabbcf3aca5e1f9144bf9169/ss_6645d744f21ee48bfabbcf3aca5e1f9144bf9169.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/6645d744f21ee48bfabbcf3aca5e1f9144bf9169/ss_6645d744f21ee48bfabbcf3aca5e1f9144bf9169.1920x1080.jpg?t=1797530781"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/c23497a4b28d4b95d987946d5eeff77e918f0431/ss_c23497a4b28d4b95d987946d5eeff77e918f0431.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/c23497a4b28d4b95d987946d5eeff77e918f0431/ss_c23497a4b28d4b95d987946d5eeff77e918f0431.1920x1080.jpg?t=1797530781"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/8f7c22a117cd03d990db2eeca4f4fadb514fab82/ss_8f7c22a117cd03d990db2eeca4f4fadb514fab82.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/8f7c22a117cd03d990db2eeca4f4fadb514fab82/ss_8f7c22a117cd03d990db2eeca4f4fadb514fab82.1920x1080.jpg?t=1797530781"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/507cb4df839544ec082ac6b463e031f011d51942/ss_507cb4df839544ec082ac6b463e031f011d51942.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/507cb4df839544ec082ac6b463e031f011d51942/ss_507cb4df839544ec082ac6b463e031f011d51942.1920x1080.jpg?t=1797530781"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/ea11ce0bf632d4b1267def9edda078d0dc2941a4/ss_ea11ce0bf632d4b1267def9edda078d0dc2941a4.600x338.jpg?t=1797530781",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/ea11ce0bf632d4b1267def9edda078d0dc2941a4/ss_ea11ce0bf632d4b1267def9edda078d0dc2941a4.1920x1080.jpg?t=1797530781"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 11"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-10300 (4 cores, 8 threads) / AMD Ryzen 5 2600"
+  ],
+  [
+   "메모리",
+   "12 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Nvidia GeForce RTX 2060 / AMD Radeon RX 5600 XT / Intel Arc A580"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "20 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-20T22:26:20.851Z"
+}

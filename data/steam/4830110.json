@@ -1,0 +1,82 @@
+{
+ "id": "4830110",
+ "name": "Did You See That?",
+ "description": "A 2 Player Anomaly Horror game where not every player sees the same reality. Explore a carnival trapped in an endless transformation, detect anomalies, verify with your friend if they see the same thing and make the right decisions before the clown Bobby loses his temper...",
+ "descLang": "en",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Ashen Studios",
+  "IURAS Studios"
+ ],
+ "publishers": [
+  "Ashen Studios"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/4b79621af9f9dd5e55d7b7b98e13a53457b881af/ss_4b79621af9f9dd5e55d7b7b98e13a53457b881af.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/4b79621af9f9dd5e55d7b7b98e13a53457b881af/ss_4b79621af9f9dd5e55d7b7b98e13a53457b881af.1920x1080.jpg?t=1797474261"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/69956af6aa099f6ae4bad8bc7828147838289b52/ss_69956af6aa099f6ae4bad8bc7828147838289b52.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/69956af6aa099f6ae4bad8bc7828147838289b52/ss_69956af6aa099f6ae4bad8bc7828147838289b52.1920x1080.jpg?t=1797474261"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/6fc51afb97079071e694cc5b6dc2a5f163360400/ss_6fc51afb97079071e694cc5b6dc2a5f163360400.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/6fc51afb97079071e694cc5b6dc2a5f163360400/ss_6fc51afb97079071e694cc5b6dc2a5f163360400.1920x1080.jpg?t=1797474261"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/f7a57bccb5b13556d2b3ed040c3882c845c66b8b/ss_f7a57bccb5b13556d2b3ed040c3882c845c66b8b.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/f7a57bccb5b13556d2b3ed040c3882c845c66b8b/ss_f7a57bccb5b13556d2b3ed040c3882c845c66b8b.1920x1080.jpg?t=1797474261"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/10650a60529f871ec9f6dd802e6982ca664a7690/ss_10650a60529f871ec9f6dd802e6982ca664a7690.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/10650a60529f871ec9f6dd802e6982ca664a7690/ss_10650a60529f871ec9f6dd802e6982ca664a7690.1920x1080.jpg?t=1797474261"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/52c9996cb3784d8b67941514d93f4863339ee31f/ss_52c9996cb3784d8b67941514d93f4863339ee31f.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/52c9996cb3784d8b67941514d93f4863339ee31f/ss_52c9996cb3784d8b67941514d93f4863339ee31f.1920x1080.jpg?t=1797474261"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/380839bc541f1d6e2059b9774d557fa47b6ede49/ss_380839bc541f1d6e2059b9774d557fa47b6ede49.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/380839bc541f1d6e2059b9774d557fa47b6ede49/ss_380839bc541f1d6e2059b9774d557fa47b6ede49.1920x1080.jpg?t=1797474261"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/51515cba7b1f73c1aab2df20b671216daaaf1f45/ss_51515cba7b1f73c1aab2df20b671216daaaf1f45.600x338.jpg?t=1797474261",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/51515cba7b1f73c1aab2df20b671216daaaf1f45/ss_51515cba7b1f73c1aab2df20b671216daaaf1f45.1920x1080.jpg?t=1797474261"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Core i5 9400 or Amd ryzen 5 3600"
+  ],
+  [
+   "메모리",
+   "16 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Nvidia GTX 1070 or AMD RX6600"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "저장 공간",
+   "3 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-20T22:26:28.883Z"
+}
