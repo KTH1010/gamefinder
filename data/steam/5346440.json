@@ -1,0 +1,87 @@
+{
+ "id": "5346440",
+ "name": "Territory Battle",
+ "description": "실시간 영토 정복 로그라이트. 목숨은 단 하나, 경쟁 국가들과 짧은 전투를 이어 가는 8막의 여정. 카드를 얻고, 에디션과 유물을 쌓아 말도 안 되는 빌드를 완성하세요. 그다음엔 온라인으로. 수십 개의 경쟁 제국과 동맹을 맺고, 배신하고, 핵을 날리세요.",
+ "descLang": "ko",
+ "genres": [
+  "인디",
+  "전략"
+ ],
+ "developers": [
+  "Territory Battle"
+ ],
+ "publishers": [
+  "Territory Battle"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/518e500d69801f427e2e38fff1af5d475930cbd6/ss_518e500d69801f427e2e38fff1af5d475930cbd6.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/518e500d69801f427e2e38fff1af5d475930cbd6/ss_518e500d69801f427e2e38fff1af5d475930cbd6.1920x1080.jpg?t=1797554006"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/684f43d8d87a00edbc9d6f58994791d55fa774ab/ss_684f43d8d87a00edbc9d6f58994791d55fa774ab.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/684f43d8d87a00edbc9d6f58994791d55fa774ab/ss_684f43d8d87a00edbc9d6f58994791d55fa774ab.1920x1080.jpg?t=1797554006"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/6469c3ebfa1a4064f2c21a8549bdc44eb1f11759/ss_6469c3ebfa1a4064f2c21a8549bdc44eb1f11759.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/6469c3ebfa1a4064f2c21a8549bdc44eb1f11759/ss_6469c3ebfa1a4064f2c21a8549bdc44eb1f11759.1920x1080.jpg?t=1797554006"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/aef934a66455080539c2c1fe09d5a284af8f5916/ss_aef934a66455080539c2c1fe09d5a284af8f5916.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/aef934a66455080539c2c1fe09d5a284af8f5916/ss_aef934a66455080539c2c1fe09d5a284af8f5916.1920x1080.jpg?t=1797554006"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/309d48ccde935ee4fcfc5ec8610baa3e23a2dd6a/ss_309d48ccde935ee4fcfc5ec8610baa3e23a2dd6a.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/309d48ccde935ee4fcfc5ec8610baa3e23a2dd6a/ss_309d48ccde935ee4fcfc5ec8610baa3e23a2dd6a.1920x1080.jpg?t=1797554006"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/9eb57a1e0f19339b05826992df0235f1a7de291e/ss_9eb57a1e0f19339b05826992df0235f1a7de291e.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/9eb57a1e0f19339b05826992df0235f1a7de291e/ss_9eb57a1e0f19339b05826992df0235f1a7de291e.1920x1080.jpg?t=1797554006"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/cea3e0b4c34099ed7ba3e115ecb9ce27ef76c12a/ss_cea3e0b4c34099ed7ba3e115ecb9ce27ef76c12a.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/cea3e0b4c34099ed7ba3e115ecb9ce27ef76c12a/ss_cea3e0b4c34099ed7ba3e115ecb9ce27ef76c12a.1920x1080.jpg?t=1797554006"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/2f06d556da764a753f0aa733465181d736b35342/ss_2f06d556da764a753f0aa733465181d736b35342.600x338.jpg?t=1797554006",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/2f06d556da764a753f0aa733465181d736b35342/ss_2f06d556da764a753f0aa733465181d736b35342.1920x1080.jpg?t=1797554006"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "2 cores / 4 threads: Intel Core i3-7100U / AMD Ryzen 3 2200U"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "WebGL 2 capable, DirectX 11: Intel HD Graphics 620 / AMD Radeon Vega 3"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "Enough for Rogue and small maps. Big online maps with many players need the recommended PC: every computer in a match runs the whole simulation. Online play requires an Internet connection."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-22T01:27:53.706Z"
+}
