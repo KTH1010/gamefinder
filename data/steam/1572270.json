@@ -1,0 +1,50 @@
+{
+ "id": "1572270",
+ "name": "F.I.S.H.",
+ "description": "A very intense rhythm game where you enforce road safety on unsuspecting fish",
+ "descLang": "en",
+ "genres": [
+  "인디"
+ ],
+ "developers": [
+  "Tim Kashani"
+ ],
+ "publishers": [
+  "Fireapples"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_b603b0b974cd30de0b93903d81d99a3fe87deea8.600x338.jpg?t=1678492398",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_b603b0b974cd30de0b93903d81d99a3fe87deea8.1920x1080.jpg?t=1678492398"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_80b7e44ea7f04b14bfad605787aca23d5fc50896.600x338.jpg?t=1678492398",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_80b7e44ea7f04b14bfad605787aca23d5fc50896.1920x1080.jpg?t=1678492398"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_aee2186f5f9dfc6df490fb0edf499e329ba3f8cf.600x338.jpg?t=1678492398",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_aee2186f5f9dfc6df490fb0edf499e329ba3f8cf.1920x1080.jpg?t=1678492398"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_e94df80d4bfe0286ae7b990c7c5857c1d7722ea6.600x338.jpg?t=1678492398",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_e94df80d4bfe0286ae7b990c7c5857c1d7722ea6.1920x1080.jpg?t=1678492398"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_5c608c9a2b1793a7ad5b18e93e9eae5a10185bc3.600x338.jpg?t=1678492398",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/ss_5c608c9a2b1793a7ad5b18e93e9eae5a10185bc3.1920x1080.jpg?t=1678492398"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Probably Windows 10"
+  ],
+  [
+   "추가 사항",
+   "This game shouldn't be too taxing on your computer"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-22T23:51:43.077Z"
+}

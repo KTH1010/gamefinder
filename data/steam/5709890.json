@@ -1,0 +1,80 @@
+{
+ "id": "5709890",
+ "name": "Gamble Taker",
+ "description": "Gamble Taker is an incremental game with one massive goal: collect one billion casino chips! Upgrade your tools, automate with drones, unlock new casino rooms and gain permanent upgrades through Prestige. Play solo or with up to 8 players!",
+ "descLang": "en",
+ "genres": [
+  "캐주얼",
+  "인디"
+ ],
+ "developers": [
+  "DreamStudios",
+  "Sandstorm in a Bottle"
+ ],
+ "publishers": [
+  "DreamStudios"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/8a6942a2212f60be2e4bd291e92f709d794b4f36/ss_8a6942a2212f60be2e4bd291e92f709d794b4f36.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/8a6942a2212f60be2e4bd291e92f709d794b4f36/ss_8a6942a2212f60be2e4bd291e92f709d794b4f36.1920x1080.jpg?t=1797740719"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/4ecc7a6891bb6f09fc62612b4f68668c4e67ddce/ss_4ecc7a6891bb6f09fc62612b4f68668c4e67ddce.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/4ecc7a6891bb6f09fc62612b4f68668c4e67ddce/ss_4ecc7a6891bb6f09fc62612b4f68668c4e67ddce.1920x1080.jpg?t=1797740719"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/a8b3131eaec1482a4193800651b69b2f68c686ba/ss_a8b3131eaec1482a4193800651b69b2f68c686ba.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/a8b3131eaec1482a4193800651b69b2f68c686ba/ss_a8b3131eaec1482a4193800651b69b2f68c686ba.1920x1080.jpg?t=1797740719"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89/ss_49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89/ss_49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89.1920x1080.jpg?t=1797740719"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/bc762ff33be66cb029d66504b1fd161226904976/ss_bc762ff33be66cb029d66504b1fd161226904976.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/bc762ff33be66cb029d66504b1fd161226904976/ss_bc762ff33be66cb029d66504b1fd161226904976.1920x1080.jpg?t=1797740719"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/f02e016048367333e1542abc932bfde5d2fa34fa/ss_f02e016048367333e1542abc932bfde5d2fa34fa.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/f02e016048367333e1542abc932bfde5d2fa34fa/ss_f02e016048367333e1542abc932bfde5d2fa34fa.1920x1080.jpg?t=1797740719"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/7795375a57700b9bb0caad586a1e1c5e69044974/ss_7795375a57700b9bb0caad586a1e1c5e69044974.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/7795375a57700b9bb0caad586a1e1c5e69044974/ss_7795375a57700b9bb0caad586a1e1c5e69044974.1920x1080.jpg?t=1797740719"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/411db990b69d97b8b1fee19bfcaa0349bee60b92/ss_411db990b69d97b8b1fee19bfcaa0349bee60b92.600x338.jpg?t=1797740719",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/411db990b69d97b8b1fee19bfcaa0349bee60b92/ss_411db990b69d97b8b1fee19bfcaa0349bee60b92.1920x1080.jpg?t=1797740719"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 11, 64-Bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i7-4790K / AMD Ryzen 5 1500X"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 980 Ti 6GB / AMD Radeon RX 6500 XT"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-22T23:51:21.698Z"
+}
