@@ -1,0 +1,84 @@
+{
+ "id": "5659500",
+ "name": "재의 원정",
+ "description": "《재의 원정》은 횡스크롤 다크 판타지 픽셀 액션 RPG입니다. 7개 직업과 126개 스킬로 5장에 걸쳐 20종의 우두머리에 도전하세요. 무작위 옵션과 고유 장비, 세트, 룬어로 나만의 빌드를 완성하세요. 혼자 즐기거나 온라인 또는 LAN에서 최대 4명이 함께 싸우세요.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "Shanghai Jiutoulong Game Studio"
+ ],
+ "publishers": [
+  "Shanghai Jiutoulong Game Studio"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/417d5e4bc1659437eb114855b0ee8b550b066af7/ss_417d5e4bc1659437eb114855b0ee8b550b066af7.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/417d5e4bc1659437eb114855b0ee8b550b066af7/ss_417d5e4bc1659437eb114855b0ee8b550b066af7.1920x1080.jpg?t=1797930519"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/735032e29d51bf59a7f0b5821dd01f3d138c579e/ss_735032e29d51bf59a7f0b5821dd01f3d138c579e.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/735032e29d51bf59a7f0b5821dd01f3d138c579e/ss_735032e29d51bf59a7f0b5821dd01f3d138c579e.1920x1080.jpg?t=1797930519"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/0b26c1531650e20ca195332025f20eed2ec81777/ss_0b26c1531650e20ca195332025f20eed2ec81777.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/0b26c1531650e20ca195332025f20eed2ec81777/ss_0b26c1531650e20ca195332025f20eed2ec81777.1920x1080.jpg?t=1797930519"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/2d42e6a2d7d0f97265b4da4bde9c6b0dbceaaf8d/ss_2d42e6a2d7d0f97265b4da4bde9c6b0dbceaaf8d.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/2d42e6a2d7d0f97265b4da4bde9c6b0dbceaaf8d/ss_2d42e6a2d7d0f97265b4da4bde9c6b0dbceaaf8d.1920x1080.jpg?t=1797930519"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/7d9a747d4054913dfa33f174d0c5f18034bfc334/ss_7d9a747d4054913dfa33f174d0c5f18034bfc334.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/7d9a747d4054913dfa33f174d0c5f18034bfc334/ss_7d9a747d4054913dfa33f174d0c5f18034bfc334.1920x1080.jpg?t=1797930519"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/0fc65f2696c6356b3bf3e72bd5dce585385297b9/ss_0fc65f2696c6356b3bf3e72bd5dce585385297b9.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/0fc65f2696c6356b3bf3e72bd5dce585385297b9/ss_0fc65f2696c6356b3bf3e72bd5dce585385297b9.1920x1080.jpg?t=1797930519"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/d65e0f1439ef5e5fa307f639a051fca9e4ac44be/ss_d65e0f1439ef5e5fa307f639a051fca9e4ac44be.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/d65e0f1439ef5e5fa307f639a051fca9e4ac44be/ss_d65e0f1439ef5e5fa307f639a051fca9e4ac44be.1920x1080.jpg?t=1797930519"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/a524846820030d6e058ac3bdd3355ddae0c7f47a/ss_a524846820030d6e058ac3bdd3355ddae0c7f47a.600x338.jpg?t=1797930519",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/a524846820030d6e058ac3bdd3355ddae0c7f47a/ss_a524846820030d6e058ac3bdd3355ddae0c7f47a.1920x1080.jpg?t=1797930519"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-4130 / AMD FX-6300 or equivalent"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Intel HD Graphics 620 or any GPU with WebGL 2 support"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "LAN co-op requires all players on the same local network."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-23T23:44:46.202Z"
+}
