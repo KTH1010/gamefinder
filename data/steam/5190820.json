@@ -1,0 +1,80 @@
+{
+ "id": "5190820",
+ "name": "Sticker Chaos",
+ "description": "Sticker Chaos is a relaxing first-person game. Peel thousands of sticky notes, explore locations, find secrets, earn money, upgrade your skills, play mini-games, and even draw on stickers!",
+ "descLang": "en",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "OnlyGames S.R.L."
+ ],
+ "publishers": [
+  "OnlyGames S.R.L."
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/78fb1e81923d13783c065a6e4b40205f6c331997/ss_78fb1e81923d13783c065a6e4b40205f6c331997.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/78fb1e81923d13783c065a6e4b40205f6c331997/ss_78fb1e81923d13783c065a6e4b40205f6c331997.1920x1080.jpg?t=1797531069"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/281a48170455244001cd59f3e8f7ac76fa20d7dc/ss_281a48170455244001cd59f3e8f7ac76fa20d7dc.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/281a48170455244001cd59f3e8f7ac76fa20d7dc/ss_281a48170455244001cd59f3e8f7ac76fa20d7dc.1920x1080.jpg?t=1797531069"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/3adfdbc2b9eac5d958258beb808574b5932a41c6/ss_3adfdbc2b9eac5d958258beb808574b5932a41c6.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/3adfdbc2b9eac5d958258beb808574b5932a41c6/ss_3adfdbc2b9eac5d958258beb808574b5932a41c6.1920x1080.jpg?t=1797531069"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/277f272ba4271b721547f95f213c930c10023e39/ss_277f272ba4271b721547f95f213c930c10023e39.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/277f272ba4271b721547f95f213c930c10023e39/ss_277f272ba4271b721547f95f213c930c10023e39.1920x1080.jpg?t=1797531069"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/c11c7cb3c4724a99289e38f25ee9cd739416555b/ss_c11c7cb3c4724a99289e38f25ee9cd739416555b.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/c11c7cb3c4724a99289e38f25ee9cd739416555b/ss_c11c7cb3c4724a99289e38f25ee9cd739416555b.1920x1080.jpg?t=1797531069"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/34a7f3f0c6531b3367cca71610d2f6a31ee38d04/ss_34a7f3f0c6531b3367cca71610d2f6a31ee38d04.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/34a7f3f0c6531b3367cca71610d2f6a31ee38d04/ss_34a7f3f0c6531b3367cca71610d2f6a31ee38d04.1920x1080.jpg?t=1797531069"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/1810e2363fc2b56c992bef00c93d883c2a82c1f3/ss_1810e2363fc2b56c992bef00c93d883c2a82c1f3.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/1810e2363fc2b56c992bef00c93d883c2a82c1f3/ss_1810e2363fc2b56c992bef00c93d883c2a82c1f3.1920x1080.jpg?t=1797531069"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/17e2d756cb7213214da21acd0618a9dd3912b553/ss_17e2d756cb7213214da21acd0618a9dd3912b553.600x338.jpg?t=1797531069",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/17e2d756cb7213214da21acd0618a9dd3912b553/ss_17e2d756cb7213214da21acd0618a9dd3912b553.1920x1080.jpg?t=1797531069"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-8100 / AMD Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "16 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GTX 1050 / RX 560"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "10 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-25T23:27:22.896Z"
+}

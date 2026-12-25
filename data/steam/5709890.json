@@ -5,7 +5,8 @@
  "descLang": "en",
  "genres": [
   "캐주얼",
-  "인디"
+  "인디",
+  "시뮬레이션"
  ],
  "developers": [
   "DreamStudios",
@@ -16,36 +17,36 @@
  ],
  "screenshots": [
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/8a6942a2212f60be2e4bd291e92f709d794b4f36/ss_8a6942a2212f60be2e4bd291e92f709d794b4f36.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/8a6942a2212f60be2e4bd291e92f709d794b4f36/ss_8a6942a2212f60be2e4bd291e92f709d794b4f36.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/8a6942a2212f60be2e4bd291e92f709d794b4f36/ss_8a6942a2212f60be2e4bd291e92f709d794b4f36.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/8a6942a2212f60be2e4bd291e92f709d794b4f36/ss_8a6942a2212f60be2e4bd291e92f709d794b4f36.1920x1080.jpg?t=1798160770"
   },
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/4ecc7a6891bb6f09fc62612b4f68668c4e67ddce/ss_4ecc7a6891bb6f09fc62612b4f68668c4e67ddce.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/4ecc7a6891bb6f09fc62612b4f68668c4e67ddce/ss_4ecc7a6891bb6f09fc62612b4f68668c4e67ddce.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/4ecc7a6891bb6f09fc62612b4f68668c4e67ddce/ss_4ecc7a6891bb6f09fc62612b4f68668c4e67ddce.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/4ecc7a6891bb6f09fc62612b4f68668c4e67ddce/ss_4ecc7a6891bb6f09fc62612b4f68668c4e67ddce.1920x1080.jpg?t=1798160770"
   },
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/a8b3131eaec1482a4193800651b69b2f68c686ba/ss_a8b3131eaec1482a4193800651b69b2f68c686ba.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/a8b3131eaec1482a4193800651b69b2f68c686ba/ss_a8b3131eaec1482a4193800651b69b2f68c686ba.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/a8b3131eaec1482a4193800651b69b2f68c686ba/ss_a8b3131eaec1482a4193800651b69b2f68c686ba.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/a8b3131eaec1482a4193800651b69b2f68c686ba/ss_a8b3131eaec1482a4193800651b69b2f68c686ba.1920x1080.jpg?t=1798160770"
   },
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89/ss_49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89/ss_49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89/ss_49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89/ss_49ebc2f5ef5a39ff10cf358c0ef80dfe7a2faf89.1920x1080.jpg?t=1798160770"
   },
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/bc762ff33be66cb029d66504b1fd161226904976/ss_bc762ff33be66cb029d66504b1fd161226904976.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/bc762ff33be66cb029d66504b1fd161226904976/ss_bc762ff33be66cb029d66504b1fd161226904976.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/bc762ff33be66cb029d66504b1fd161226904976/ss_bc762ff33be66cb029d66504b1fd161226904976.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/bc762ff33be66cb029d66504b1fd161226904976/ss_bc762ff33be66cb029d66504b1fd161226904976.1920x1080.jpg?t=1798160770"
   },
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/f02e016048367333e1542abc932bfde5d2fa34fa/ss_f02e016048367333e1542abc932bfde5d2fa34fa.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/f02e016048367333e1542abc932bfde5d2fa34fa/ss_f02e016048367333e1542abc932bfde5d2fa34fa.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/f02e016048367333e1542abc932bfde5d2fa34fa/ss_f02e016048367333e1542abc932bfde5d2fa34fa.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/f02e016048367333e1542abc932bfde5d2fa34fa/ss_f02e016048367333e1542abc932bfde5d2fa34fa.1920x1080.jpg?t=1798160770"
   },
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/7795375a57700b9bb0caad586a1e1c5e69044974/ss_7795375a57700b9bb0caad586a1e1c5e69044974.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/7795375a57700b9bb0caad586a1e1c5e69044974/ss_7795375a57700b9bb0caad586a1e1c5e69044974.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/7795375a57700b9bb0caad586a1e1c5e69044974/ss_7795375a57700b9bb0caad586a1e1c5e69044974.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/7795375a57700b9bb0caad586a1e1c5e69044974/ss_7795375a57700b9bb0caad586a1e1c5e69044974.1920x1080.jpg?t=1798160770"
   },
   {
-   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/411db990b69d97b8b1fee19bfcaa0349bee60b92/ss_411db990b69d97b8b1fee19bfcaa0349bee60b92.600x338.jpg?t=1797992569",
-   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/411db990b69d97b8b1fee19bfcaa0349bee60b92/ss_411db990b69d97b8b1fee19bfcaa0349bee60b92.1920x1080.jpg?t=1797992569"
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/411db990b69d97b8b1fee19bfcaa0349bee60b92/ss_411db990b69d97b8b1fee19bfcaa0349bee60b92.600x338.jpg?t=1798160770",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/411db990b69d97b8b1fee19bfcaa0349bee60b92/ss_411db990b69d97b8b1fee19bfcaa0349bee60b92.1920x1080.jpg?t=1798160770"
   }
  ],
  "requirements": [
@@ -76,5 +77,5 @@
  ],
  "koreanSupport": true,
  "isFree": false,
- "fetchedAt": "2026-12-24T23:28:44.771Z"
+ "fetchedAt": "2026-12-25T23:27:17.997Z"
 }

@@ -1,0 +1,84 @@
+{
+ "id": "5770790",
+ "name": "Drain The Pool!",
+ "description": "Grandpa left you his waterpark, one enormous pool, and a spoon. Drain it! Scoop, pump and blast the water out in this first-person incremental game, sell every litre, upgrade your tools, dive for lost treasure, and find out what is waiting at the bottom.",
+ "descLang": "en",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Zayed Gaming"
+ ],
+ "publishers": [
+  "Zayed Gaming"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/82679da47974f3e1ae835b9f85539505a5c4849c/ss_82679da47974f3e1ae835b9f85539505a5c4849c.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/82679da47974f3e1ae835b9f85539505a5c4849c/ss_82679da47974f3e1ae835b9f85539505a5c4849c.1920x1080.jpg?t=1798113666"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/d03bd50bfdae79df86bd1f9ff2a20f48144ab03e/ss_d03bd50bfdae79df86bd1f9ff2a20f48144ab03e.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/d03bd50bfdae79df86bd1f9ff2a20f48144ab03e/ss_d03bd50bfdae79df86bd1f9ff2a20f48144ab03e.1920x1080.jpg?t=1798113666"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/8bc0163102a24784057b0c90e81d30137a78f90a/ss_8bc0163102a24784057b0c90e81d30137a78f90a.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/8bc0163102a24784057b0c90e81d30137a78f90a/ss_8bc0163102a24784057b0c90e81d30137a78f90a.1920x1080.jpg?t=1798113666"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/f7b1e08b27983c651e4ab4a77a6f398b80b775de/ss_f7b1e08b27983c651e4ab4a77a6f398b80b775de.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/f7b1e08b27983c651e4ab4a77a6f398b80b775de/ss_f7b1e08b27983c651e4ab4a77a6f398b80b775de.1920x1080.jpg?t=1798113666"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/81196d46767dcb85ba694a6fdd85d975d2270df1/ss_81196d46767dcb85ba694a6fdd85d975d2270df1.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/81196d46767dcb85ba694a6fdd85d975d2270df1/ss_81196d46767dcb85ba694a6fdd85d975d2270df1.1920x1080.jpg?t=1798113666"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/3e9cd68fb6f47e5c22eda8dc5cee7e6a41b4dcaa/ss_3e9cd68fb6f47e5c22eda8dc5cee7e6a41b4dcaa.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/3e9cd68fb6f47e5c22eda8dc5cee7e6a41b4dcaa/ss_3e9cd68fb6f47e5c22eda8dc5cee7e6a41b4dcaa.1920x1080.jpg?t=1798113666"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/62f29d0f8ced52586eddf9070431d8d7464367e9/ss_62f29d0f8ced52586eddf9070431d8d7464367e9.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/62f29d0f8ced52586eddf9070431d8d7464367e9/ss_62f29d0f8ced52586eddf9070431d8d7464367e9.1920x1080.jpg?t=1798113666"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/14846d6f0988a4e96acd6b9b7940f23355ff911c/ss_14846d6f0988a4e96acd6b9b7940f23355ff911c.600x338.jpg?t=1798113666",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/14846d6f0988a4e96acd6b9b7940f23355ff911c/ss_14846d6f0988a4e96acd6b9b7940f23355ff911c.1920x1080.jpg?t=1798113666"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-6100 / AMD Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 265"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "Requires a 64-bit processor and operating system"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-25T23:27:11.316Z"
+}

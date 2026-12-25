@@ -1,0 +1,87 @@
+{
+ "id": "4828800",
+ "name": "앨리스의 데스크톱 모험",
+ "description": "Alice's Desktop Adventure는 데스크톱 방치형 RPG입니다. 온라인을 지원하며 Alice가 화면 구석에서 자동 전투로 전리품을 모읍니다. 방치 플레이 중 의상과 능력치가 붙은 전용 세트 장비가 드롭되며 Steam 인벤토리에서 다른 플레이어와 거래할 수 있습니다.",
+ "descLang": "ko",
+ "genres": [
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "EvilaGames"
+ ],
+ "publishers": [
+  "EvilaGames"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/fab59e545ae124b10492b08bb1919cc50c8c240c/ss_fab59e545ae124b10492b08bb1919cc50c8c240c.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/fab59e545ae124b10492b08bb1919cc50c8c240c/ss_fab59e545ae124b10492b08bb1919cc50c8c240c.1920x1080.jpg?t=1797812218"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/1c832d205710b9cfe977b64f3d5c371afdc98ef3/ss_1c832d205710b9cfe977b64f3d5c371afdc98ef3.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/1c832d205710b9cfe977b64f3d5c371afdc98ef3/ss_1c832d205710b9cfe977b64f3d5c371afdc98ef3.1920x1080.jpg?t=1797812218"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/eb84123732e8dfd83f2ef93b1819b02d7552d310/ss_eb84123732e8dfd83f2ef93b1819b02d7552d310.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/eb84123732e8dfd83f2ef93b1819b02d7552d310/ss_eb84123732e8dfd83f2ef93b1819b02d7552d310.1920x1080.jpg?t=1797812218"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/5172184f0c6f6f1af7dd75cc48ad1805a3047c98/ss_5172184f0c6f6f1af7dd75cc48ad1805a3047c98.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/5172184f0c6f6f1af7dd75cc48ad1805a3047c98/ss_5172184f0c6f6f1af7dd75cc48ad1805a3047c98.1920x1080.jpg?t=1797812218"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/7287fe6741995283424f0a30bb36eeed0881cca7/ss_7287fe6741995283424f0a30bb36eeed0881cca7.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/7287fe6741995283424f0a30bb36eeed0881cca7/ss_7287fe6741995283424f0a30bb36eeed0881cca7.1920x1080.jpg?t=1797812218"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/ae457d0181c22187d85729beecdbfa3fc9e78403/ss_ae457d0181c22187d85729beecdbfa3fc9e78403.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/ae457d0181c22187d85729beecdbfa3fc9e78403/ss_ae457d0181c22187d85729beecdbfa3fc9e78403.1920x1080.jpg?t=1797812218"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/85837191729e7d5aeea479b23859ac004b1f96d9/ss_85837191729e7d5aeea479b23859ac004b1f96d9.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/85837191729e7d5aeea479b23859ac004b1f96d9/ss_85837191729e7d5aeea479b23859ac004b1f96d9.1920x1080.jpg?t=1797812218"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/6ad70dca2e0f87a5b6568bd88bfc8021ba6112af/ss_6ad70dca2e0f87a5b6568bd88bfc8021ba6112af.600x338.jpg?t=1797812218",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/6ad70dca2e0f87a5b6568bd88bfc8021ba6112af/ss_6ad70dca2e0f87a5b6568bd88bfc8021ba6112af.1920x1080.jpg?t=1797812218"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-6100 / AMD Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Integrated graphics"
+  ],
+  [
+   "DirectX",
+   "버전 9.0"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible sound card"
+  ],
+  [
+   "VR 지원",
+   "Not supported."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-25T23:27:16.362Z"
+}
