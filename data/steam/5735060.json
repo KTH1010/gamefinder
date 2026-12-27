@@ -1,0 +1,80 @@
+{
+ "id": "5735060",
+ "name": "Auto Supply Simulator",
+ "description": "Run your own auto parts store. Order stock on the PC, fill the shelves, set your prices and serve customers at the counter. Mix car paint to the gram, open trade accounts with the town's garages and deliver their orders in your van. Play solo or in online co-op with up to 4 players.",
+ "descLang": "en",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Eden Studio"
+ ],
+ "publishers": [
+  "Eden Studio"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3/ss_f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3/ss_f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3.1920x1080.jpg?t=1798188573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/a8289c0acdf0d5c36dd32a1ba400c3248f45660c/ss_a8289c0acdf0d5c36dd32a1ba400c3248f45660c.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/a8289c0acdf0d5c36dd32a1ba400c3248f45660c/ss_a8289c0acdf0d5c36dd32a1ba400c3248f45660c.1920x1080.jpg?t=1798188573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/6dc2d41f935e961760e73cee34542531cce8ab0a/ss_6dc2d41f935e961760e73cee34542531cce8ab0a.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/6dc2d41f935e961760e73cee34542531cce8ab0a/ss_6dc2d41f935e961760e73cee34542531cce8ab0a.1920x1080.jpg?t=1798188573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/4215f8d861f52e1030610fe93f9f51a722720fcf/ss_4215f8d861f52e1030610fe93f9f51a722720fcf.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/4215f8d861f52e1030610fe93f9f51a722720fcf/ss_4215f8d861f52e1030610fe93f9f51a722720fcf.1920x1080.jpg?t=1798188573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/329462641d6fa32084e0ae7045ee4bf6a6d70e3c/ss_329462641d6fa32084e0ae7045ee4bf6a6d70e3c.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/329462641d6fa32084e0ae7045ee4bf6a6d70e3c/ss_329462641d6fa32084e0ae7045ee4bf6a6d70e3c.1920x1080.jpg?t=1798188573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/ffe9ade7014e45228da383260f4c5b09adbf9617/ss_ffe9ade7014e45228da383260f4c5b09adbf9617.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/ffe9ade7014e45228da383260f4c5b09adbf9617/ss_ffe9ade7014e45228da383260f4c5b09adbf9617.1920x1080.jpg?t=1798188573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/6c8b295ff9499ff38a2f8dc3c764d8137521a305/ss_6c8b295ff9499ff38a2f8dc3c764d8137521a305.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/6c8b295ff9499ff38a2f8dc3c764d8137521a305/ss_6c8b295ff9499ff38a2f8dc3c764d8137521a305.1920x1080.jpg?t=1798188573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/9a62c36b6bb3f0ee9d925d908c7d6e21b0dd26a9/ss_9a62c36b6bb3f0ee9d925d908c7d6e21b0dd26a9.600x338.jpg?t=1798188573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/9a62c36b6bb3f0ee9d925d908c7d6e21b0dd26a9/ss_9a62c36b6bb3f0ee9d925d908c7d6e21b0dd26a9.1920x1080.jpg?t=1798188573"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cœurs)"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 580 8 GB"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "10 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-27T22:54:31.940Z"
+}

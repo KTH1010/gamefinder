@@ -1,0 +1,73 @@
+{
+ "id": "1250760",
+ "name": "파 어웨이 Far Away",
+ "description": "Far Away is a visual novel full of dark humor depicting immersive storylines rather than romantic drama. You will play as Krosa, a typical girl who experiences gang conflicts, crimes, conspiracies, and family grudges in the port city of Bedjan.",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "캐주얼",
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "Gratesca"
+ ],
+ "publishers": [
+  "Gratesca"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_d3442aef21b45de57a154d6b16442f405676bac6.600x338.jpg?t=1772681524",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_d3442aef21b45de57a154d6b16442f405676bac6.1920x1080.jpg?t=1772681524"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_b6b4ffa423143b8f0aca3bf03d317630d21f6a58.600x338.jpg?t=1772681524",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_b6b4ffa423143b8f0aca3bf03d317630d21f6a58.1920x1080.jpg?t=1772681524"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_3994afe71d065fa70b98a4e23d589b4266bbb9e7.600x338.jpg?t=1772681524",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_3994afe71d065fa70b98a4e23d589b4266bbb9e7.1920x1080.jpg?t=1772681524"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_24efda30e68034aed5c602193b7993a53e57a25e.600x338.jpg?t=1772681524",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_24efda30e68034aed5c602193b7993a53e57a25e.1920x1080.jpg?t=1772681524"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_5952c758d014179cf2dc424270afaee6141fa5da.600x338.jpg?t=1772681524",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_5952c758d014179cf2dc424270afaee6141fa5da.1920x1080.jpg?t=1772681524"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_88ba1d3ffbab38a36c74420a561a11035cb22ad6.600x338.jpg?t=1772681524",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250760/ss_88ba1d3ffbab38a36c74420a561a11035cb22ad6.1920x1080.jpg?t=1772681524"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 10,Windows 7"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3 2.00 GHz 或 AMD A10"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Intel® HD Graphics 3000"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "3 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-27T22:54:42.188Z"
+}
