@@ -1,0 +1,92 @@
+{
+ "id": "5672650",
+ "name": "Summit's Wrong",
+ "description": "1-6인 협동 구조 게임. 구조대에 마지막으로 남은 밴을 타고 길이 끝나는 곳까지 달려가, 그곳에 갇힌 사람들을 찾아 살려서 집으로 데려오세요.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "인디"
+ ],
+ "developers": [
+  "Kronhold"
+ ],
+ "publishers": [
+  "Kronhold"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/4688d0c8fee37124aecbd8c649b626787aff2f2d/ss_4688d0c8fee37124aecbd8c649b626787aff2f2d.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/4688d0c8fee37124aecbd8c649b626787aff2f2d/ss_4688d0c8fee37124aecbd8c649b626787aff2f2d.1920x1080.jpg?t=1798470624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/d86d05c77904be28d7f2a4cd959b315486831678/ss_d86d05c77904be28d7f2a4cd959b315486831678.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/d86d05c77904be28d7f2a4cd959b315486831678/ss_d86d05c77904be28d7f2a4cd959b315486831678.1920x1080.jpg?t=1798470624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/117fd616b27d4a13dddfa402224f2eecb986f417/ss_117fd616b27d4a13dddfa402224f2eecb986f417.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/117fd616b27d4a13dddfa402224f2eecb986f417/ss_117fd616b27d4a13dddfa402224f2eecb986f417.1920x1080.jpg?t=1798470624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/98fcdc1427e592987bba678ea6a8965b1b78b89b/ss_98fcdc1427e592987bba678ea6a8965b1b78b89b.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/98fcdc1427e592987bba678ea6a8965b1b78b89b/ss_98fcdc1427e592987bba678ea6a8965b1b78b89b.1920x1080.jpg?t=1798470624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/f9db7a1eaa10e3d67f56937c842d1f25fb00cb76/ss_f9db7a1eaa10e3d67f56937c842d1f25fb00cb76.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/f9db7a1eaa10e3d67f56937c842d1f25fb00cb76/ss_f9db7a1eaa10e3d67f56937c842d1f25fb00cb76.1920x1080.jpg?t=1798470624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/f657633b32088a58dcdc86c9808047995d75e4ad/ss_f657633b32088a58dcdc86c9808047995d75e4ad.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/f657633b32088a58dcdc86c9808047995d75e4ad/ss_f657633b32088a58dcdc86c9808047995d75e4ad.1920x1080.jpg?t=1798470624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/2596932b618d139a50fb1d184b04e2771d93f6aa/ss_2596932b618d139a50fb1d184b04e2771d93f6aa.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/2596932b618d139a50fb1d184b04e2771d93f6aa/ss_2596932b618d139a50fb1d184b04e2771d93f6aa.1920x1080.jpg?t=1798470624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/04cffb6568015513fc56993c0d6ca21120ded168/ss_04cffb6568015513fc56993c0d6ca21120ded168.600x338.jpg?t=1798470624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/04cffb6568015513fc56993c0d6ca21120ded168/ss_04cffb6568015513fc56993c0d6ca21120ded168.1920x1080.jpg?t=1798470624"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64비트"
+  ],
+  [
+   "프로세서",
+   "Intel Core i7-3770 또는 AMD Ryzen 3 3200G (4코어)"
+  ],
+  [
+   "메모리",
+   "16 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1650 4GB 또는 AMD Radeon RX 570 4GB (DirectX 12, Shader Model 6)"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "8 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX 호환"
+  ],
+  [
+   "추가 사항",
+   "\"낮음\" 프리셋, 1080p, 30 FPS. SSD 권장. 온라인 협동에는 Steam 계정이 필요하며 마이크 사용을 권장합니다."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-29T02:25:53.045Z"
+}
