@@ -1,0 +1,69 @@
+{
+ "id": "1357610",
+ "name": "Desktop Farm",
+ "description": "데스크탑에서 농장을 지을 수있는 편안한 게임. 당신의 농장은 대화 형 라이브 배경 화면이 될 것입니다. 다른 일을 백그라운드에서 연주하기에 적합합니다.",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션",
+  "전략"
+ ],
+ "developers": [
+  "3dm_live_wallpapers"
+ ],
+ "publishers": [
+  "3dm_live_wallpapers"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_ecefdad649543ca2858abdd9e0f1a34bece9b5a1.600x338.jpg?t=1714274073",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_ecefdad649543ca2858abdd9e0f1a34bece9b5a1.1920x1080.jpg?t=1714274073"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_725b30d2f14bf1405391efc6ba26883f87e30d04.600x338.jpg?t=1714274073",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_725b30d2f14bf1405391efc6ba26883f87e30d04.1920x1080.jpg?t=1714274073"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_895aa2111a46e79e345e8aeb819663d37e612248.600x338.jpg?t=1714274073",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_895aa2111a46e79e345e8aeb819663d37e612248.1920x1080.jpg?t=1714274073"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_812d537cfef53912365858c76f2ce0c66a181538.600x338.jpg?t=1714274073",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_812d537cfef53912365858c76f2ce0c66a181538.1920x1080.jpg?t=1714274073"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_dc826c72e268a388d6a7152cb396af3f4cd4eabd.600x338.jpg?t=1714274073",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_dc826c72e268a388d6a7152cb396af3f4cd4eabd.1920x1080.jpg?t=1714274073"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_d9210afff9a3d688dae6223065047b7b27ff529e.600x338.jpg?t=1714274073",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357610/ss_d9210afff9a3d688dae6223065047b7b27ff529e.1920x1080.jpg?t=1714274073"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 / 11 Only!"
+  ],
+  [
+   "프로세서",
+   "Intel® Core™ i3-7100U Processor"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce 1050 or simillar"
+  ],
+  [
+   "저장 공간",
+   "200 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:13.718Z"
+}

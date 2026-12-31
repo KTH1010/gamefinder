@@ -1,0 +1,85 @@
+{
+ "id": "339580",
+ "name": "Ember",
+ "description": "Ember is a homage to classic role-playing games (RPG) that features a deep branching story, endless exploration across dynamic and living environments, a robust skill system, and an intricate crafting system.",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "인디",
+  "RPG",
+  "전략"
+ ],
+ "developers": [
+  "N-Fusion Interactive"
+ ],
+ "publishers": [
+  "505 Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_a88181ad13add918bece093eef99ddf1efe8a084.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_a88181ad13add918bece093eef99ddf1efe8a084.1920x1080.jpg?t=1591259546"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_34338610d73c46d762506ae7f3e0c332e1cc5f26.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_34338610d73c46d762506ae7f3e0c332e1cc5f26.1920x1080.jpg?t=1591259546"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_18b05eb7faf8ed94e9731fa66352004bef2d6c80.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_18b05eb7faf8ed94e9731fa66352004bef2d6c80.1920x1080.jpg?t=1591259546"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_d48ecd292eb91fa128d9285980cbdb048d041870.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_d48ecd292eb91fa128d9285980cbdb048d041870.1920x1080.jpg?t=1591259546"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_df739314989a700cd39f69b069b2586a36fa839e.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_df739314989a700cd39f69b069b2586a36fa839e.1920x1080.jpg?t=1591259546"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_9df8d0a958663eaef6a3b45eac7230acbc224085.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_9df8d0a958663eaef6a3b45eac7230acbc224085.1920x1080.jpg?t=1591259546"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_22c03ec090a29f1b5a07fd0b007247c0be00de25.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_22c03ec090a29f1b5a07fd0b007247c0be00de25.1920x1080.jpg?t=1591259546"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_75f0d921e60d02ec88fdca2db7c04e68983403c3.600x338.jpg?t=1591259546",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339580/ss_75f0d921e60d02ec88fdca2db7c04e68983403c3.1920x1080.jpg?t=1591259546"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7"
+  ],
+  [
+   "프로세서",
+   "Core 2 Duo 2.5 GHz or equivalent"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "ATI Radeon HD 2000 series or NVIDIA 8000 series"
+  ],
+  [
+   "DirectX",
+   "버전 9.0c"
+  ],
+  [
+   "저장 공간",
+   "4 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "No accelerated sound hardware required"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:17.045Z"
+}

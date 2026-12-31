@@ -1,0 +1,80 @@
+{
+ "id": "1968710",
+ "name": "MEATGRINDER",
+ "description": "Meatgrinder는 혼란스럽고 빠르게 진행되는 FPS입니다. 민첩성과 총을 사용하여, 속도가 빠른 트럭, 기차, 비행기 위에서 엄청난 레벨을 뛰어넘으세요. 컷신이나 스토리라인 없이 순수한 액션만 있습니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "인디"
+ ],
+ "developers": [
+  "Vampire Squid"
+ ],
+ "publishers": [
+  "Vampire Squid"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_0dca569fab7c39df0d4d92acf6fb8f27647099ab.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_0dca569fab7c39df0d4d92acf6fb8f27647099ab.1920x1080.jpg?t=1697706749"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_ab5d110fed99c5b06f03e90a845547f2efbabd32.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_ab5d110fed99c5b06f03e90a845547f2efbabd32.1920x1080.jpg?t=1697706749"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_67cad49c77e3b6f5514364d28a6d7cf35a38c81a.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_67cad49c77e3b6f5514364d28a6d7cf35a38c81a.1920x1080.jpg?t=1697706749"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_345aa7a49cb1c738ab5a00a2ac20379780edcded.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_345aa7a49cb1c738ab5a00a2ac20379780edcded.1920x1080.jpg?t=1697706749"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_c4b5894629d4f102ba64278d594edbef20347817.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_c4b5894629d4f102ba64278d594edbef20347817.1920x1080.jpg?t=1697706749"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_84c744c6396794ee309e86bb025e6e82a11275b7.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_84c744c6396794ee309e86bb025e6e82a11275b7.1920x1080.jpg?t=1697706749"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_31978715a5623ec7a7adf724417daeb8168f77d3.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_31978715a5623ec7a7adf724417daeb8168f77d3.1920x1080.jpg?t=1697706749"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_1725381f22f3e6bd2b6f078400751ac21a85907f.600x338.jpg?t=1697706749",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968710/ss_1725381f22f3e6bd2b6f078400751ac21a85907f.1920x1080.jpg?t=1697706749"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7+"
+  ],
+  [
+   "프로세서",
+   "CPU @ 2+ GHz, 4 cores"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVidia GTX 960"
+  ],
+  [
+   "DirectX",
+   "버전 9.0"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:10.486Z"
+}

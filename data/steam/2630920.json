@@ -1,0 +1,76 @@
+{
+ "id": "2630920",
+ "name": "Shrot",
+ "description": "Shrot is a bite-sized old-school action RTS set on a sandy planet with horses, tractors and techno music.",
+ "descLang": "en",
+ "genres": [
+  "액션",
+  "인디",
+  "전략"
+ ],
+ "developers": [
+  "Spytihněv"
+ ],
+ "publishers": [
+  "Spytihněv"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_62fbb54b8f50a7d3af09c5072c23dcd6df0f1d8c.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_62fbb54b8f50a7d3af09c5072c23dcd6df0f1d8c.1920x1080.jpg?t=1758966894"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_663d971e88f33894875c601d5da163502d770cf2.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_663d971e88f33894875c601d5da163502d770cf2.1920x1080.jpg?t=1758966894"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_3023a43470923d37bae9d39b227170f24a55ac3a.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_3023a43470923d37bae9d39b227170f24a55ac3a.1920x1080.jpg?t=1758966894"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_4afdedc044c4816400a1888e438eff940e03ed36.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_4afdedc044c4816400a1888e438eff940e03ed36.1920x1080.jpg?t=1758966894"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_c297303b2a4aab45ace380089a5547f8f20c2c0d.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_c297303b2a4aab45ace380089a5547f8f20c2c0d.1920x1080.jpg?t=1758966894"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_64d4c6231ea6537999b1edc1be8016e5b22640fd.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_64d4c6231ea6537999b1edc1be8016e5b22640fd.1920x1080.jpg?t=1758966894"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_3b085a6f65c31e31bce76b6cac4dc7d77c1a412a.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_3b085a6f65c31e31bce76b6cac4dc7d77c1a412a.1920x1080.jpg?t=1758966894"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_cb99ea6251e1a3fefe758069cff0276731d2412f.600x338.jpg?t=1758966894",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630920/ss_cb99ea6251e1a3fefe758069cff0276731d2412f.1920x1080.jpg?t=1758966894"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows XP / 7 / 10 / 11"
+  ],
+  [
+   "프로세서",
+   "2.5 GHz Dual Core"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Intel HD 4400"
+  ],
+  [
+   "저장 공간",
+   "350 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:08.707Z"
+}

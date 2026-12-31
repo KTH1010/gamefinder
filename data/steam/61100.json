@@ -1,0 +1,54 @@
+{
+ "id": "61100",
+ "name": "Lucid",
+ "description": "Discover a new way to match blocks in this otherworldly, Zen-like, relaxing puzzle experience. Lucid is the world's first Match-All puzzle game, in which you clear areas by combining all the blocks of an area. Enjoy the stunning visuals and relaxing sound effects as you make combos and hunt for the next perfect area to clear.",
+ "descLang": "en",
+ "genres": [
+  "인디",
+  "캐주얼"
+ ],
+ "developers": [
+  "YeaBoing"
+ ],
+ "publishers": [
+  "YeaBoing"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_27c8bddf3b6d85d083542eb90f11994f8ec39e49.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_27c8bddf3b6d85d083542eb90f11994f8ec39e49.1920x1080.jpg?t=1447354413"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_1adcb5ace436bd049291a20ea59a51d654331e2b.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_1adcb5ace436bd049291a20ea59a51d654331e2b.1920x1080.jpg?t=1447354413"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_70aacfdb0f5552ea9ae1036db3cf74477a22f43a.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_70aacfdb0f5552ea9ae1036db3cf74477a22f43a.1920x1080.jpg?t=1447354413"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_4610c807223fe53deb3b90753a5d675bac1f1b87.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_4610c807223fe53deb3b90753a5d675bac1f1b87.1920x1080.jpg?t=1447354413"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_6b9852ef0abb8d1d6655ce36b63c2920550d0c34.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_6b9852ef0abb8d1d6655ce36b63c2920550d0c34.1920x1080.jpg?t=1447354413"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_afa097f5f34868e69cade607e392c13b1694de01.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_afa097f5f34868e69cade607e392c13b1694de01.1920x1080.jpg?t=1447354413"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_91926d4a7421520d96f696b0c08c75e71b631820.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_91926d4a7421520d96f696b0c08c75e71b631820.1920x1080.jpg?t=1447354413"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_310f1656c0576696c375bf5632d14e0ff02d7cd8.600x338.jpg?t=1447354413",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/61100/ss_310f1656c0576696c375bf5632d14e0ff02d7cd8.1920x1080.jpg?t=1447354413"
+  }
+ ],
+ "requirements": [],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:20.435Z"
+}

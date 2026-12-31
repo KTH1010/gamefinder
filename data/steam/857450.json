@@ -1,0 +1,87 @@
+{
+ "id": "857450",
+ "name": "ISLAND",
+ "description": "Sanzenkai Setsuna awakens on the shore of isolated island Urashima with no memories of his past. Befriending three local girls, Rinne, Karen, and Sara, Setsuna's quest to discover the secrets of Urashima and how they tie into his own past - and future - begins.",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "캐주얼"
+ ],
+ "developers": [
+  "Frontwing"
+ ],
+ "publishers": [
+  "Frontwing USA"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_74b0d83402ad5379ac85c0aedc1fd8dd578feef0.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_74b0d83402ad5379ac85c0aedc1fd8dd578feef0.1920x1080.jpg?t=1790567558"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_40913a1fb7d86b737973910de18ac589bfce87ec.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_40913a1fb7d86b737973910de18ac589bfce87ec.1920x1080.jpg?t=1790567558"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_ccf59004ede58c608b7f8ee1784a584c1992c723.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_ccf59004ede58c608b7f8ee1784a584c1992c723.1920x1080.jpg?t=1790567558"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_b97258bb2b510e8057e82b28e7a37a7b106b0ba1.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_b97258bb2b510e8057e82b28e7a37a7b106b0ba1.1920x1080.jpg?t=1790567558"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_cbdde0a7016e848b46ba49c86ad3b9bad298e582.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_cbdde0a7016e848b46ba49c86ad3b9bad298e582.1920x1080.jpg?t=1790567558"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_e60162ac376255169eb9e71b1ac3fa67064a9278.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_e60162ac376255169eb9e71b1ac3fa67064a9278.1920x1080.jpg?t=1790567558"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_8d945852ff7df78bfa97e8087d8c81ba271a2bb4.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_8d945852ff7df78bfa97e8087d8c81ba271a2bb4.1920x1080.jpg?t=1790567558"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_e1ecd3da5b7ce28eb2d783f968969f88e1cad986.600x338.jpg?t=1790567558",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857450/ss_e1ecd3da5b7ce28eb2d783f968969f88e1cad986.1920x1080.jpg?t=1790567558"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "7/8.1/10"
+  ],
+  [
+   "프로세서",
+   "Intel Core 2 DUO"
+  ],
+  [
+   "메모리",
+   "1 GB RAM"
+  ],
+  [
+   "그래픽",
+   "VRAM320MB, 1280×720"
+  ],
+  [
+   "DirectX",
+   "버전 9.0c"
+  ],
+  [
+   "저장 공간",
+   "4 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "Support for PCM playback through DirectSound"
+  ],
+  [
+   "추가 사항",
+   "Windows Media Player 9 equivalent or higher"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:15.375Z"
+}

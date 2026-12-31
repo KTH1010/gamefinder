@@ -1,0 +1,81 @@
+{
+ "id": "1149620",
+ "name": "Gas Station Simulator",
+ "description": "Buy an abandoned gas station and restore it to its full glory. Renovate, upgrade and expand upon the offered services to keep up with your clients demands.",
+ "descLang": "en",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "DRAGO entertainment"
+ ],
+ "publishers": [
+  "DRAGO entertainment",
+  "Shochiku"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_4707569d03521819ff41362e0923c36c58839b26.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_4707569d03521819ff41362e0923c36c58839b26.1920x1080.jpg?t=1796920624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_94aa6330dab81dc306e55166f002c8840c4408de.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_94aa6330dab81dc306e55166f002c8840c4408de.1920x1080.jpg?t=1796920624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_1f470c0c30f67b895c2caed1cae983d0fbb53a54.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_1f470c0c30f67b895c2caed1cae983d0fbb53a54.1920x1080.jpg?t=1796920624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_33d03da735eb77872c25169e1f3e1d70f4461b59.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_33d03da735eb77872c25169e1f3e1d70f4461b59.1920x1080.jpg?t=1796920624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_76e87c290054a6e7f41913db743c420e401391a3.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_76e87c290054a6e7f41913db743c420e401391a3.1920x1080.jpg?t=1796920624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_12a84e32f0a195efccdc4ab76e7af308b939e0f1.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_12a84e32f0a195efccdc4ab76e7af308b939e0f1.1920x1080.jpg?t=1796920624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_1e70a6346a33237ad8c5e72ce820ea133eb05d0b.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_1e70a6346a33237ad8c5e72ce820ea133eb05d0b.1920x1080.jpg?t=1796920624"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_0f44902e25e8282a375f86ea4543bd592e2887dd.600x338.jpg?t=1796920624",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_0f44902e25e8282a375f86ea4543bd592e2887dd.1920x1080.jpg?t=1796920624"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3 3.0 GHz or Ryzen 3xxx"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Nvidia GeForce GTX 960 4GB VRAM"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "10 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:12.098Z"
+}

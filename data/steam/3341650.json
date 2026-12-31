@@ -1,0 +1,80 @@
+{
+ "id": "3341650",
+ "name": "PIGFACE",
+ "description": "당신은 자신의 피로 만들어진 웅덩이 속에서 깨질 듯한 두통을 겪으며 깨어났습니다. 당신은 끔찍한 과거에 발목을 잡힌 끔찍한 여인, 엑시트입니다. 당신의 두개골에 폭탄을 박아넣은 자들을 위해 계약을 수행하세요. 총성이 난무하든, 천천히 전략적으로 행동하든, 그것은 중요하지 않습니다. 그들은 당신이 무슨 짓이든 할 것임을 알고 있으니까요.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "인디",
+  "앞서 해보기"
+ ],
+ "developers": [
+  "titolovesyou"
+ ],
+ "publishers": [
+  "DreadXP"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/60c0d85dfe5dcc491ff0452941aee2e38416920a/ss_60c0d85dfe5dcc491ff0452941aee2e38416920a.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/60c0d85dfe5dcc491ff0452941aee2e38416920a/ss_60c0d85dfe5dcc491ff0452941aee2e38416920a.1920x1080.jpg?t=1789140272"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/c6ed80d825c768dffe32ef0f7bc54d0fb92d88e6/ss_c6ed80d825c768dffe32ef0f7bc54d0fb92d88e6.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/c6ed80d825c768dffe32ef0f7bc54d0fb92d88e6/ss_c6ed80d825c768dffe32ef0f7bc54d0fb92d88e6.1920x1080.jpg?t=1789140272"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/1e43d8e2c316277f1d2a1131c7caeb64fa137633/ss_1e43d8e2c316277f1d2a1131c7caeb64fa137633.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/1e43d8e2c316277f1d2a1131c7caeb64fa137633/ss_1e43d8e2c316277f1d2a1131c7caeb64fa137633.1920x1080.jpg?t=1789140272"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/52dc8daa3d5e3866354b6b0cf41e7658d12730be/ss_52dc8daa3d5e3866354b6b0cf41e7658d12730be.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/52dc8daa3d5e3866354b6b0cf41e7658d12730be/ss_52dc8daa3d5e3866354b6b0cf41e7658d12730be.1920x1080.jpg?t=1789140272"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/162bdcef56db9562cbf8c374bf63224323acfc89/ss_162bdcef56db9562cbf8c374bf63224323acfc89.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/162bdcef56db9562cbf8c374bf63224323acfc89/ss_162bdcef56db9562cbf8c374bf63224323acfc89.1920x1080.jpg?t=1789140272"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/b4f7389dfd3475dff8f463e096636d3ed69c5011/ss_b4f7389dfd3475dff8f463e096636d3ed69c5011.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/b4f7389dfd3475dff8f463e096636d3ed69c5011/ss_b4f7389dfd3475dff8f463e096636d3ed69c5011.1920x1080.jpg?t=1789140272"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/e5aacac2a469f770d1c20e1b7041c9d5d9ca86de/ss_e5aacac2a469f770d1c20e1b7041c9d5d9ca86de.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/e5aacac2a469f770d1c20e1b7041c9d5d9ca86de/ss_e5aacac2a469f770d1c20e1b7041c9d5d9ca86de.1920x1080.jpg?t=1789140272"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/403659f83fc6c8ed3a9c7b29fa1cb8222add7a4d/ss_403659f83fc6c8ed3a9c7b29fa1cb8222add7a4d.600x338.jpg?t=1789140272",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341650/403659f83fc6c8ed3a9c7b29fa1cb8222add7a4d/ss_403659f83fc6c8ed3a9c7b29fa1cb8222add7a4d.1920x1080.jpg?t=1789140272"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "2.4 GHz Dual Core Processor Or Higher"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Geforce GTX 960 or Equivalent"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "5 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-31T00:29:06.947Z"
+}
