@@ -1,0 +1,71 @@
+{
+ "id": "5508060",
+ "name": "再来亿竿 One Last Cast",
+ "description": "《One Last Cast》는 바탕화면 한쪽에 작은 낚시터를 띄워 두고 세계 곳곳을 여행하는 픽셀 아트 방치형 낚시 게임입니다. 일하다 잠깐 쉬는 사이, 곁을 지키는 반려동물과 함께 오늘의 조과를 확인하세요. 낚시 도감을 채우다 보면 어느새 한 번만 더 낚싯대를 던지게 됩니다.",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디"
+ ],
+ "developers": [
+  "Shorepause Studio"
+ ],
+ "publishers": [
+  "Shorepause Studio"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/3568754b942a3b217990963ac037e726baaec53a/ss_3568754b942a3b217990963ac037e726baaec53a.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/3568754b942a3b217990963ac037e726baaec53a/ss_3568754b942a3b217990963ac037e726baaec53a.1920x1080.jpg?t=1797418053"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/00e70556bbf5c6e815fbb885e356817d3fd15ac4/ss_00e70556bbf5c6e815fbb885e356817d3fd15ac4.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/00e70556bbf5c6e815fbb885e356817d3fd15ac4/ss_00e70556bbf5c6e815fbb885e356817d3fd15ac4.1920x1080.jpg?t=1797418053"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/6a58a29ea8594d60338136d71ce95a612d8c6be2/ss_6a58a29ea8594d60338136d71ce95a612d8c6be2.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/6a58a29ea8594d60338136d71ce95a612d8c6be2/ss_6a58a29ea8594d60338136d71ce95a612d8c6be2.1920x1080.jpg?t=1797418053"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/891c3aa42ea528ffb59ed45d23f3d05e26ce81a0/ss_891c3aa42ea528ffb59ed45d23f3d05e26ce81a0.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/891c3aa42ea528ffb59ed45d23f3d05e26ce81a0/ss_891c3aa42ea528ffb59ed45d23f3d05e26ce81a0.1920x1080.jpg?t=1797418053"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/9c1da08b740a6ee08e0470896ee20bf0ce1bdbc9/ss_9c1da08b740a6ee08e0470896ee20bf0ce1bdbc9.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/9c1da08b740a6ee08e0470896ee20bf0ce1bdbc9/ss_9c1da08b740a6ee08e0470896ee20bf0ce1bdbc9.1920x1080.jpg?t=1797418053"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/ac6dbd3a8e8bcf3ed8a7f5b63529b85cdfb114a5/ss_ac6dbd3a8e8bcf3ed8a7f5b63529b85cdfb114a5.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/ac6dbd3a8e8bcf3ed8a7f5b63529b85cdfb114a5/ss_ac6dbd3a8e8bcf3ed8a7f5b63529b85cdfb114a5.1920x1080.jpg?t=1797418053"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/7160010f8ee06f6a2e7cc6e9e53711bec308dfc7/ss_7160010f8ee06f6a2e7cc6e9e53711bec308dfc7.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/7160010f8ee06f6a2e7cc6e9e53711bec308dfc7/ss_7160010f8ee06f6a2e7cc6e9e53711bec308dfc7.1920x1080.jpg?t=1797418053"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/131cabadb91a6c17fd32a92ada2c3a6c9fcebe12/ss_131cabadb91a6c17fd32a92ada2c3a6c9fcebe12.600x338.jpg?t=1797418053",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508060/131cabadb91a6c17fd32a92ada2c3a6c9fcebe12/ss_131cabadb91a6c17fd32a92ada2c3a6c9fcebe12.1920x1080.jpg?t=1797418053"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "intel core i3"
+  ],
+  [
+   "메모리",
+   "1 GB RAM"
+  ],
+  [
+   "저장 공간",
+   "800 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2027-01-02T00:45:16.391Z"
+}
